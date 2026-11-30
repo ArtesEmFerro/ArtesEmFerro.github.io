@@ -16,7 +16,7 @@ Construído inteiramente em **HTML5 semântico** e **CSS3 puro**, sem frameworks
 ### Principais Características
 
 - **Visual Metalúrgico Moderno:** Identidade técnica dark com malha blueprint industrial, gradientes em tom âmbar/cobre forja e alto contraste (inspirado no modelo do Grupo Imesul).
-- **Top Bar Utilitária:** Horário de atendimento, área atendida (Bauru, Jaú, Botucatu, Marília e região Centro-Oeste Paulista) e canal direto pelo WhatsApp.
+- **Top Bar Utilitária:** Horário de atendimento, área atendida (Campo Grande, MS e região) e canal direto pelo WhatsApp.
 - **Navegação por Aplicações:** Seleção rápida por tipo de demanda (Móveis & Interiores, Comércio & Lojas, Segurança & Fechamentos, Estruturas & Mezaninos).
 - **Busca em Tempo Real & Filtros por Categoria:** Pesquisa instantânea por nome, medida ou especificação técnica sem recarregar a página.
 - **Bandeja de Orçamento Interativa (Quote Tray):** Permite selecionar produtos, ajustar quantidades, salvar a lista e as observações no navegador e enviar uma solicitação detalhada pelo WhatsApp.
