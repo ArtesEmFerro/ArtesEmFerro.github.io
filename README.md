@@ -21,7 +21,7 @@ Construído inteiramente em **HTML5 semântico** e **CSS3 puro**, sem frameworks
 - **Busca em Tempo Real & Filtros por Categoria:** Pesquisa instantânea por nome, medida ou especificação técnica sem recarregar a página.
 - **Bandeja de Orçamento Interativa (Quote Tray):** Permite selecionar produtos, ajustar quantidades, salvar a lista e as observações no navegador e enviar uma solicitação detalhada pelo WhatsApp.
 - **Como Solicitar Orçamento em 3 Passos:** Fluxo didático que orienta o cliente desde a escolha do material até o recebimento da proposta técnica.
-- **Catálogo Técnico Detalhado:** Cards responsivos com tags de materiais (Aço SAE 1020, solda MIG/MAG, pintura epóxi) e tabelas de medidas de referência.
+- **Catálogo Técnico Detalhado:** Cards responsivos com tags de materiais (Cantoneira 3/4" × 1/8", Metalon 30×20 Ch. 20, Metalon 20×20 Ch. 18, acabamento em Tinta Esmalte Sintético Suvinil Fosco — Grafite Claro) e tabelas de medidas de referência.
 - **Política de Uso e Encomendas:** Página dedicada (`politica-de-uso.html`) com termos de garantia estrutural, prazos e privacidade.
 - **Acessibilidade e Performance:** HTML5 semântico, CSS puro sem frameworks pesados, suporte nativo a `prefers-reduced-motion` e total compatibilidade com **GitHub Pages**.
 
@@ -38,27 +38,25 @@ ArtesEmFerro/
 │   └── styles.css              # Design tokens (:root), layout responsivo e componentes
 └── assets/
     ├── logo.jpg                # Logotipo oficial da marca
-    ├── icons/                  # Ícones auxiliares
-    └── catalog/                # Fotografias das peças do catálogo
-        └── LEIA-ME.txt         # Especificações recomendadas para as imagens
+    └── catalog/                # Fotografias adicionais das peças do catálogo
 ```
 
 ---
 
 ## Manutenção de Imagens e Catálogo
 
-### Substituir imagens de referência (placeholders)
+### Padrão de imagens
 
-1. Substitua as fotografias de referência em `./assets/catalog/`, mantendo os nomes correspondentes (`suporte-estante.jpg`, `prateleira-suspensa.jpg`, `mesa-estrutura.jpg`, `grade-portao.jpg`, `escada-corrimao.jpg`, `suporte-tv-painel.jpg`). A seção institucional não depende de um arquivo de imagem externo.
-2. No arquivo `index.html`, atualize o `src` e o texto alternativo (`alt`) da imagem existente no card do item:
+1. Salve as fotografias das peças em `./assets/` (ou `./assets/catalog/`).
+2. No arquivo `index.html`, adicione ou atualize o `src` e o texto alternativo (`alt`) da imagem no card do item:
 
 ```html
 <img
-  src="./assets/catalog/suporte-estante.jpg"
-  alt="Suporte estante artesanal em ferro com acabamento preto fosco"
+  src="./assets/rack-gaveteiro-ripado.jpg"
+  alt="Rack industrial com extremidades ripadas e gaveteiro central em esmalte sintético grafite claro fosco"
   loading="lazy"
-  width="800"
-  height="600"
+  width="1280"
+  height="720"
 />
 ```
 

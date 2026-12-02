@@ -246,17 +246,17 @@
                 type="text"
                 id="hero-search-field"
                 class="hero-search-input"
-                placeholder="Busque por produto ou especificação (ex: metalon, suporte, mesa, escada...)"
+                placeholder="Busque por produto ou material (ex: metalon 30x20, cantoneira, rack, estante, grade...)"
                 aria-label="Campo de pesquisa de produtos"
               />
             </div>
             <div class="hero-quick-tags">
               <span class="hero-quick-tag-label">Atalhos rápidos:</span>
               <button class="quick-chip" onclick="filterCatalog('todos')">Todos</button>
-              <button class="quick-chip" onclick="filterCatalog('moveis')">Mesas &amp; Móveis</button>
-              <button class="quick-chip" onclick="filterCatalog('suportes')">Prateleiras &amp; Suportes</button>
-              <button class="quick-chip" onclick="filterCatalog('portoes')">Grades &amp; Portões</button>
-              <button class="quick-chip" onclick="filterCatalog('estruturas')">Escadas &amp; Corrimãos</button>
+              <button class="quick-chip" onclick="filterCatalog('racks-mesas')">Racks &amp; Mesas</button>
+              <button class="quick-chip" onclick="filterCatalog('estantes-aparadores')">Estantes &amp; Aparadores</button>
+              <button class="quick-chip" onclick="filterCatalog('prateleiras-bancos')">Prateleiras &amp; Bancos</button>
+              <button class="quick-chip" onclick="filterCatalog('seguranca-grades')">Segurança &amp; Grades</button>
             </div>
           </div>
 
@@ -341,70 +341,70 @@
 
         <div class="applications-grid">
 
-          <!-- Card 1: Residencial & Interiores -->
-          <article class="app-card" onclick="filterCatalog('moveis')" tabindex="0" role="button" aria-label="Filtrar produtos de Móveis e Interiores">
+          <!-- Card 1: Racks & Mesas -->
+          <article class="app-card" onclick="filterCatalog('racks-mesas')" tabindex="0" role="button" aria-label="Filtrar Racks e Mesas Industriais">
             <div class="app-card-icon">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
             </div>
-            <h3 class="app-card-title">Móveis &amp; Interiores</h3>
+            <h3 class="app-card-title">Racks &amp; Mesas</h3>
             <p class="app-card-desc">
-              Estruturas minimalistas e robustas para compor ambientes com visual industrial sofisticado.
+              Linha robusta em Metalon 30×20 mm (Chapa 20) e peças leves em 20×20 mm (Chapa 18) com madeira amadeirada.
             </p>
             <ul class="app-card-items">
-              <li>Mesas de centro e jantar com base de aço</li>
-              <li>Prateleiras suspensas em cantoneira</li>
-              <li>Estantes modulares em perfil metalon</li>
+              <li>Racks estruturais com reforço em X e gaveteiro</li>
+              <li>Mesinhas de centro com laterais ripadas</li>
+              <li>Mesas laterais e banquetas helicoidais</li>
             </ul>
             <div class="app-card-action">Ver peças desta linha →</div>
           </article>
 
-          <!-- Card 2: Comercial & Corporativo -->
-          <article class="app-card" onclick="filterCatalog('suportes')" tabindex="0" role="button" aria-label="Filtrar suportes e peças comerciais">
+          <!-- Card 2: Estantes & Aparadores -->
+          <article class="app-card" onclick="filterCatalog('estantes-aparadores')" tabindex="0" role="button" aria-label="Filtrar Estantes e Aparadores">
             <div class="app-card-icon">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
             </div>
-            <h3 class="app-card-title">Comércio &amp; Lojas</h3>
+            <h3 class="app-card-title">Estantes &amp; Aparadores</h3>
             <p class="app-card-desc">
-              Mobiliário e suportes para vitrines, showrooms, escritórios e estabelecimentos gastronômicos.
+              Móveis sob medida em Metalon 20×20 mm (Chapa 18) para salas, halls, bares e espaços comerciais.
             </p>
             <ul class="app-card-items">
-              <li>Araras e expositores reforçados</li>
-              <li>Bancadas de atendimento e caixas</li>
-              <li>Suportes murais de alta capacidade</li>
+              <li>Estantes assimétricas com nichos e adega</li>
+              <li>Estantes altas com gabinete inferior de 4 portas</li>
+              <li>Aparadores bar ripados e base leque</li>
             </ul>
             <div class="app-card-action">Ver peças desta linha →</div>
           </article>
 
-          <!-- Card 3: Segurança & Fechamentos -->
-          <article class="app-card" onclick="filterCatalog('portoes')" tabindex="0" role="button" aria-label="Filtrar portões e grades">
-            <div class="app-card-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
-            </div>
-            <h3 class="app-card-title">Segurança &amp; Fechamentos</h3>
-            <p class="app-card-desc">
-              Proteção com design: portões reforçados, gradil e grades com soldas resistentes e acabamento fino.
-            </p>
-            <ul class="app-card-items">
-              <li>Portões pivotantes e basculantes</li>
-              <li>Grades artísticas em barra chata</li>
-              <li>Telas e divisórias metálicas</li>
-            </ul>
-            <div class="app-card-action">Ver peças desta linha →</div>
-          </article>
-
-          <!-- Card 4: Estrutural & Obra -->
-          <article class="app-card" onclick="filterCatalog('estruturas')" tabindex="0" role="button" aria-label="Filtrar escadas e estruturas">
+          <!-- Card 3: Prateleiras & Bancos -->
+          <article class="app-card" onclick="filterCatalog('prateleiras-bancos')" tabindex="0" role="button" aria-label="Filtrar Prateleiras e Bancos">
             <div class="app-card-icon">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 20h4v-4h4v-4h4v-4h4V4"/><path d="M3 20L20 3"/></svg>
             </div>
-            <h3 class="app-card-title">Estruturas &amp; Mezaninos</h3>
+            <h3 class="app-card-title">Prateleiras &amp; Bancos</h3>
             <p class="app-card-desc">
-              Execução conforme normas técnicas (NBR), vigas, escadas de alta carga e corrimãos de apoio.
+              Soluções suspensas e assentos reforçados com acabamento em Tinta Esmalte Sintético Suvinil Fosco (Grafite Claro) e madeira tratada.
             </p>
             <ul class="app-card-items">
-              <li>Escadas caracol, marinheiro e retas</li>
-              <li>Corrimãos de segurança NBR 9077</li>
-              <li>Gabaritos e estruturas especiais</li>
+              <li>Bancos industriais em Metalon 30×20 Ch. 20</li>
+              <li>Prateleiras suspensas duplas com reforço em X</li>
+              <li>Dimensionamento exato para área interna ou externa</li>
+            </ul>
+            <div class="app-card-action">Ver peças desta linha →</div>
+          </article>
+
+          <!-- Card 4: Segurança & Grades -->
+          <article class="app-card" onclick="filterCatalog('seguranca-grades')" tabindex="0" role="button" aria-label="Filtrar Segurança e Grades">
+            <div class="app-card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+            </div>
+            <h3 class="app-card-title">Segurança &amp; Grades</h3>
+            <p class="app-card-desc">
+              Proteção em cantoneira 3/4" × 1/8" com gradeamento soldado e utilidades urbanas de alta resistência.
+            </p>
+            <ul class="app-card-items">
+              <li>Grades fixas para padrão de energia e água</li>
+              <li>Painéis e grades geométricas sob medida</li>
+              <li>Lixeira retrátil de fixação em muro</li>
             </ul>
             <div class="app-card-action">Ver peças desta linha →</div>
           </article>
@@ -433,22 +433,19 @@
         <div class="catalog-filter-bar">
           <div class="category-tabs" role="tablist" aria-label="Filtro de categorias">
             <button class="category-tab active" data-filter="todos" onclick="filterCatalog('todos')" role="tab" aria-selected="true">
-              Todos <span class="tab-count" id="count-todos">7</span>
+              Todos <span class="tab-count" id="count-todos">15</span>
             </button>
-            <button class="category-tab" data-filter="moveis" onclick="filterCatalog('moveis')" role="tab" aria-selected="false">
-              Mesas &amp; Móveis <span class="tab-count" id="count-moveis">1</span>
+            <button class="category-tab" data-filter="racks-mesas" onclick="filterCatalog('racks-mesas')" role="tab" aria-selected="false">
+              Racks &amp; Mesas <span class="tab-count" id="count-racks-mesas">5</span>
             </button>
-            <button class="category-tab" data-filter="suportes" onclick="filterCatalog('suportes')" role="tab" aria-selected="false">
-              Estantes &amp; Suportes <span class="tab-count" id="count-suportes">2</span>
+            <button class="category-tab" data-filter="estantes-aparadores" onclick="filterCatalog('estantes-aparadores')" role="tab" aria-selected="false">
+              Estantes &amp; Aparadores <span class="tab-count" id="count-estantes-aparadores">5</span>
             </button>
-            <button class="category-tab" data-filter="portoes" onclick="filterCatalog('portoes')" role="tab" aria-selected="false">
-              Grades &amp; Portões <span class="tab-count" id="count-portoes">1</span>
+            <button class="category-tab" data-filter="prateleiras-bancos" onclick="filterCatalog('prateleiras-bancos')" role="tab" aria-selected="false">
+              Prateleiras &amp; Bancos <span class="tab-count" id="count-prateleiras-bancos">2</span>
             </button>
-            <button class="category-tab" data-filter="estruturas" onclick="filterCatalog('estruturas')" role="tab" aria-selected="false">
-              Escadas &amp; Corrimãos <span class="tab-count" id="count-estruturas">1</span>
-            </button>
-            <button class="category-tab" data-filter="especiais" onclick="filterCatalog('especiais')" role="tab" aria-selected="false">
-              Painéis &amp; Especiais <span class="tab-count" id="count-especiais">2</span>
+            <button class="category-tab" data-filter="seguranca-grades" onclick="filterCatalog('seguranca-grades')" role="tab" aria-selected="false">
+              Segurança &amp; Grades <span class="tab-count" id="count-seguranca-grades">3</span>
             </button>
           </div>
 
@@ -458,7 +455,7 @@
               type="text"
               id="catalog-search-input"
               class="catalog-search-input"
-              placeholder="Filtrar por nome ou medida..."
+              placeholder="Filtrar por nome, material ou medida..."
               aria-label="Filtrar itens do catálogo"
             />
           </div>
@@ -467,321 +464,143 @@
         <!-- Grid de Produtos -->
         <div class="catalog-grid" id="products-container" role="list">
 
-          <!-- ─── CARD 1: Suporte / Estante Artesanal ─── -->
+          <!-- ═══════════════════════════════════════════
+               LINHA SEGURANÇA & UTILIDADES — Cantoneira 3/4" × 1/8"
+          ═══════════════════════════════════════════ -->
+
+          <!-- ─── CARD 1: Grade Fixa de Proteção para Padrão de Energia & Registro de Água ─── -->
           <article
             class="product-card"
-            data-category="suportes"
-            data-id="suporte-estante"
-            data-title="Suporte Estante Artesanal"
-            data-measure="80 x 180 x 30 cm"
+            data-category="seguranca-grades"
+            data-id="grade-protecao-energia"
+            data-title="Grade Fixa de Proteção para Padrão de Energia &amp; Registro de Água"
+            data-material="Cantoneira de aço 3/4&quot; × 1/8&quot; — Tinta Esmalte Sintético Suvinil Acabamento Fosco (Cor Grafite Claro)"
+            data-measure="58 × 32 cm (ou sob medida) — Cantoneira 3/4&quot; × 1/8&quot;"
             role="listitem"
-            aria-label="Suporte Estante Artesanal"
+            aria-label="Grade Fixa de Proteção para Padrão de Energia e Registro de Água"
+          >
+            <div class="card-image-wrap card-image-wrap--contain">
+              <img
+                src="./assets/protecao-de-energia.webp"
+                alt="Grade Fixa de Proteção para Padrão de Energia e Registro de Água em Cantoneira 3/4 x 1/8"
+                id="img-grade-energia"
+                loading="lazy"
+                width="1200"
+                height="1200"
+              />
+              <span class="card-badge">Mais Procurado</span>
+              <div class="card-thumb-switch" role="group" aria-label="Alternar entre ficha técnica e foto instalada">
+                <button type="button" class="thumb-btn active" aria-pressed="true" data-image-alt="Grade Fixa de Proteção para Padrão de Energia com especificações e medidas" onclick="switchCardImg('img-grade-energia', './assets/protecao-de-energia.webp', this)">Ficha</button>
+                <button type="button" class="thumb-btn" aria-pressed="false" data-image-alt="Grade Fixa de Proteção instalada sobre padrão de energia com visor livre" onclick="switchCardImg('img-grade-energia', './assets/grade-protecao-instalada.jpg', this)">Instalada</button>
+              </div>
+            </div>
+
+            <div class="card-body">
+              <div class="card-header-meta">
+                <span class="card-category">Linha Segurança · Cantoneira 3/4" × 1/8"</span>
+              </div>
+              <h3 class="card-title">Grade Fixa de Proteção para Padrão de Energia &amp; Registro de Água</h3>
+              <div class="card-spec-tags">
+                <span class="spec-tag spec-tag--material">Cantoneira 3/4" × 1/8"</span>
+                <span class="spec-tag">Grade Ondulada Soldada</span>
+                <span class="spec-tag">Esmalte Suvinil Grafite Claro Fosco</span>
+              </div>
+
+              <p class="card-desc">
+                Grade fixa sem porta fabricada em cantoneira de aço 3/4" × 1/8" com gradeamento ondulado soldado de alta resistência.
+                Permite leitura do medidor ou hidrômetro sem abrir, conta com abas reforçadas para fixação em muro e acabamento em Tinta Esmalte Sintético Suvinil Acabamento Fosco na cor Grafite Claro.
+              </p>
+
+              <div class="measures-block">
+                <div class="measures-title">
+                  <span>Especificações Técnicas</span>
+                  <span>Padrão ou Sob Medida</span>
+                </div>
+                <table class="measures-table">
+                  <tbody>
+                    <tr>
+                      <td>Medida padrão</td>
+                      <td>58 cm (A) × 32 cm (L)</td>
+                    </tr>
+                    <tr>
+                      <td>Moldura estrutural</td>
+                      <td>Cantoneira 3/4" × 1/8" (3,17 mm)</td>
+                    </tr>
+                    <tr>
+                      <td>Gradeamento</td>
+                      <td>Tela ondulada soldada de alta resistência</td>
+                    </tr>
+                    <tr>
+                      <td>Pintura / Acabamento</td>
+                      <td>Esmalte Sintético Suvinil Fosco — Grafite Claro</td>
+                    </tr>
+                    <tr>
+                      <td>Fixação</td>
+                      <td>Abas reforçadas (acompanha parafusos e buchas)</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <div class="card-actions-row">
+                <button
+                  type="button"
+                  aria-pressed="false"
+                  aria-label="Adicionar Grade Fixa de Proteção para Padrão de Energia e Registro de Água à cotação"
+                  class="btn btn-add-quote"
+                  onclick="toggleQuoteItem('grade-protecao-energia', 'Grade Fixa de Proteção para Padrão de Energia & Registro de Água')"
+                >
+                  + Adicionar à Cotação
+                </button>
+                <a
+                  href="https://wa.me/5514998278402?text=Olá!%20Tenho%20interesse%20na%20Grade%20Fixa%20de%20Prote%C3%A7%C3%A3o%20para%20Padr%C3%A3o%20de%20Energia%20%26%20Registro%20de%20%C3%81gua%20(Cantoneira%203%2F4%22%20%C3%97%201%2F8%22%2C%20Esmalte%20Sint%C3%A9tico%20Suvinil%20Fosco%20Grafite%20Claro%2C%20medida%20padr%C3%A3o%2058%C3%9732%20cm%20ou%20sob%20medida).%20Poderia%20me%20passar%20um%20or%C3%A7amento%3F"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-whatsapp btn-sm"
+                  aria-label="Orçar Grade Fixa de Proteção via WhatsApp"
+                >
+                  Orçar
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ─── CARD 2: Painel / Grade Geométrica Sob Medida ─── -->
+          <article
+            class="product-card"
+            data-category="seguranca-grades"
+            data-id="painel-grade-geometrica"
+            data-title="Painel / Grade Geométrica Sob Medida"
+            data-material="Cantoneira 3/4&quot; × 1/8&quot; e barras de aço soldadas — Tinta Esmalte Sintético Suvinil Acabamento Fosco (Cor Grafite Claro)"
+            data-measure="Vão sob medida — Cantoneira 3/4&quot; × 1/8&quot;"
+            role="listitem"
+            aria-label="Painel e Grade Geométrica Sob Medida"
           >
             <div class="card-image-wrap">
               <img
-                src="./assets/catalog/suporte-estante.jpg"
-                alt="Render 3D do Suporte Estante Artesanal em Metalon e Madeira"
+                src="./assets/grade-geometrica.jpg"
+                alt="Painel e Grade Geométrica Sob Medida em aço carbono com acabamento fosco"
                 loading="lazy"
-                width="1000"
-                height="750"
+                width="608"
+                height="760"
               />
               <span class="card-badge">Sob Medida</span>
             </div>
 
             <div class="card-body">
               <div class="card-header-meta">
-                <span class="card-category">Estante · Suporte de Carga</span>
+                <span class="card-category">Linha Segurança · Cantoneira 3/4" × 1/8"</span>
               </div>
-              <h3 class="card-title">Suporte Estante Artesanal</h3>
+              <h3 class="card-title">Painel / Grade Geométrica Sob Medida</h3>
               <div class="card-spec-tags">
-                <span class="spec-tag">Perfil 20x20 mm</span>
-                <span class="spec-tag">Aço SAE 1020</span>
-                <span class="spec-tag">Solda MIG</span>
+                <span class="spec-tag spec-tag--material">Cantoneira 3/4" × 1/8"</span>
+                <span class="spec-tag">Barras Soldadas</span>
+                <span class="spec-tag">Esmalte Suvinil Grafite Claro Fosco</span>
               </div>
 
               <p class="card-desc">
-                Estrutura robusta em perfil quadrado de aço carbono com soldagem contínua MIG.
-                Tratamento anticorrosivo em esmalte industrial (preto fosco ou grafite).
-                Compatível com prateleiras em madeira maciça, MDF ou chapas de aço perfuradas.
-              </p>
-
-              <div class="measures-block">
-                <div class="measures-title">
-                  <span>Medidas de Referência</span>
-                  <span>Capacidade: 40kg/nível</span>
-                </div>
-                <table class="measures-table">
-                  <tbody>
-                    <tr>
-                      <td>Largura total</td>
-                      <td>80 cm (padrão)</td>
-                    </tr>
-                    <tr>
-                      <td>Altura total</td>
-                      <td>180 cm (padrão)</td>
-                    </tr>
-                    <tr>
-                      <td>Profundidade</td>
-                      <td>30 cm</td>
-                    </tr>
-                    <tr>
-                      <td>Perfil estrutural</td>
-                      <td>20×20 mm — parede 1,5 mm</td>
-                    </tr>
-                    <tr>
-                      <td>Nº de prateleiras</td>
-                      <td>5 níveis (ajustáveis)</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-
-              <div class="card-actions-row">
-                <button
-                  type="button"
-                  aria-pressed="false"
-                  aria-label="Adicionar Suporte Estante Artesanal à cotação"
-                  class="btn btn-add-quote"
-                  onclick="toggleQuoteItem('suporte-estante', 'Suporte Estante Artesanal')"
-                >
-                  + Adicionar à Cotação
-                </button>
-                <a
-                  href="https://wa.me/5514998278402?text=Olá!%20Tenho%20interesse%20no%20Suporte%20Estante%20Artesanal.%20Poderia%20me%20passar%20um%20orçamento%3F"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="btn btn-whatsapp btn-sm"
-                  aria-label="Orçar Suporte Estante Artesanal via WhatsApp"
-                >
-                  Orçar
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <!-- ─── CARD 2: Prateleira Suspensa em Aço ─── -->
-          <article
-            class="product-card"
-            data-category="suportes"
-            data-id="prateleira-suspensa"
-            data-title="Prateleira Suspensa em Aço"
-            data-measure="80 x 25 x 30 cm"
-            role="listitem"
-            aria-label="Prateleira Suspensa em Aço"
-          >
-            <div class="card-image-wrap">
-              <img
-                src="./assets/catalog/prateleira-suspensa.jpg"
-                alt="Render 3D da Prateleira Suspensa em Aço e Cantoneira 30x30"
-                loading="lazy"
-                width="1000"
-                height="750"
-              />
-              <span class="card-badge">Mais Vendido</span>
-            </div>
-
-            <div class="card-body">
-              <div class="card-header-meta">
-                <span class="card-category">Prateleira · Suspensa</span>
-              </div>
-              <h3 class="card-title">Prateleira Suspensa em Aço</h3>
-              <div class="card-spec-tags">
-                <span class="spec-tag">Cantoneira 30x30 mm</span>
-                <span class="spec-tag">Chapa 1.0 mm</span>
-                <span class="spec-tag">Solda MIG</span>
-                <span class="spec-tag">Fixação Reforçada</span>
-              </div>
-
-              <p class="card-desc">
-                Cantoneira de aço carbono projetada para ancoragem firme com buchas de alta resistência.
-                Opções com chapa superior em aço dobrado ou travessas para madeira.
-                Acabamento fosco anticorrosivo ideal para cozinhas gourmet, adegas e escritórios.
-              </p>
-
-              <div class="measures-block">
-                <div class="measures-title">
-                  <span>Medidas de Referência</span>
-                  <span>Carga: até 20kg</span>
-                </div>
-                <table class="measures-table">
-                  <tbody>
-                    <tr>
-                      <td>Comprimento</td>
-                      <td>60 / 80 / 100 cm</td>
-                    </tr>
-                    <tr>
-                      <td>Profundidade</td>
-                      <td>20 / 25 / 30 cm</td>
-                    </tr>
-                    <tr>
-                      <td>Cantoneira base</td>
-                      <td>30×30 mm — esp. 2 mm</td>
-                    </tr>
-                    <tr>
-                      <td>Chapa superior</td>
-                      <td>Aço 1010 de 1,0 mm</td>
-                    </tr>
-                    <tr>
-                      <td>Fixação</td>
-                      <td>Parafusos + buchas 8 mm</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-
-              <div class="card-actions-row">
-                <button
-                  type="button"
-                  aria-pressed="false"
-                  aria-label="Adicionar Prateleira Suspensa em Aço à cotação"
-                  class="btn btn-add-quote"
-                  onclick="toggleQuoteItem('prateleira-suspensa', 'Prateleira Suspensa em Aço')"
-                >
-                  + Adicionar à Cotação
-                </button>
-                <a
-                  href="https://wa.me/5514998278402?text=Olá!%20Gostaria%20de%20orçar%20a%20Prateleira%20Suspensa%20em%20Aço.%20Pode%20me%20ajudar%3F"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="btn btn-whatsapp btn-sm"
-                  aria-label="Orçar Prateleira Suspensa via WhatsApp"
-                >
-                  Orçar
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <!-- ─── CARD 3: Mesa / Estrutura Sob Medida ─── -->
-          <article
-            class="product-card"
-            data-category="moveis"
-            data-id="mesa-estrutura"
-            data-title="Mesa / Estrutura Sob Medida"
-            data-measure="140 x 80 x 75 cm"
-            role="listitem"
-            aria-label="Mesa Estrutura Sob Medida"
-          >
-            <div class="card-image-wrap">
-              <img
-                src="./assets/catalog/mesa-estrutura.jpg"
-                alt="Render 3D da Mesa Estrutura Sob Medida em Tubo de Aço 50x30"
-                loading="lazy"
-                width="1000"
-                height="750"
-              />
-              <span class="card-badge">Linha Industrial</span>
-            </div>
-
-            <div class="card-body">
-              <div class="card-header-meta">
-                <span class="card-category">Mesa · Base Estrutural</span>
-              </div>
-              <h3 class="card-title">Mesa / Estrutura Sob Medida</h3>
-              <div class="card-spec-tags">
-                <span class="spec-tag">Tubo 50x30 mm</span>
-                <span class="spec-tag">Nivelador Embutido</span>
-                <span class="spec-tag">Solda MIG</span>
-                <span class="spec-tag">Suporta até 150kg</span>
-              </div>
-
-              <p class="card-desc">
-                Base estrutural em tubo retangular ou quadrado, com niveladores reguláveis embutidos para
-                compensar desníveis de piso. Soldagem TIG/MIG nos vértices com polimento fino. Aceita
-                tampos de madeira maciça, granito, vidro temperado ou porcelanato.
-              </p>
-
-              <div class="measures-block">
-                <div class="measures-title">
-                  <span>Medidas de Referência</span>
-                  <span>Carga: até 150kg</span>
-                </div>
-                <table class="measures-table">
-                  <tbody>
-                    <tr>
-                      <td>Comprimento</td>
-                      <td>Sob medida (ref. 140 cm)</td>
-                    </tr>
-                    <tr>
-                      <td>Largura</td>
-                      <td>Sob medida (ref. 80 cm)</td>
-                    </tr>
-                    <tr>
-                      <td>Altura padrão</td>
-                      <td>75 cm (ajuste ±15 mm)</td>
-                    </tr>
-                    <tr>
-                      <td>Tubo estrutural</td>
-                      <td>50×30 mm — esp. 1,5 mm</td>
-                    </tr>
-                    <tr>
-                      <td>Acabamento</td>
-                      <td>Esmalte preto fosco / verniz</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-
-              <div class="card-actions-row">
-                <button
-                  type="button"
-                  aria-pressed="false"
-                  aria-label="Adicionar Mesa / Estrutura Sob Medida à cotação"
-                  class="btn btn-add-quote"
-                  onclick="toggleQuoteItem('mesa-estrutura', 'Mesa / Estrutura Sob Medida')"
-                >
-                  + Adicionar à Cotação
-                </button>
-                <a
-                  href="https://wa.me/5514998278402?text=Olá!%20Tenho%20interesse%20em%20uma%20Mesa%20%2F%20Estrutura%20Sob%20Medida.%20Posso%20enviar%20as%20medidas%20para%20orçamento%3F"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="btn btn-whatsapp btn-sm"
-                  aria-label="Orçar Mesa Estrutura via WhatsApp"
-                >
-                  Orçar
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <!-- ─── CARD 4: Grade / Portão Artístico ─── -->
-          <article
-            class="product-card"
-            data-category="portoes"
-            data-id="grade-portao"
-            data-title="Grade &amp; Portão Artístico em Ferro"
-            data-measure="Vão sob medida"
-            role="listitem"
-            aria-label="Grade e Portão Artístico em Ferro"
-          >
-            <div class="card-image-wrap">
-              <img
-                src="./assets/catalog/grade-portao.jpg"
-                alt="Render 3D de Grade e Portão Artístico em Barra Chata e Redonda"
-                loading="lazy"
-                width="1000"
-                height="750"
-              />
-              <span class="card-badge">Alta Segurança</span>
-            </div>
-
-            <div class="card-body">
-              <div class="card-header-meta">
-                <span class="card-category">Portão · Grade · Fachada</span>
-              </div>
-              <h3 class="card-title">Grade &amp; Portão Artístico</h3>
-              <div class="card-spec-tags">
-                <span class="spec-tag">Barra Ø 12 mm</span>
-                <span class="spec-tag">Chata 1" x 3/16"</span>
-                <span class="spec-tag">Solda MIG</span>
-                <span class="spec-tag">Anticorrosivo Epóxi</span>
-              </div>
-
-              <p class="card-desc">
-                Fechamentos em barra chata ou redonda forjada, com desenhos geométricos contemporâneos ou
-                arabescos clássicos. Soldagem de alta penetração, desengraxe, fosfatização e esmalte protetivo
-                com solda MIG para resistir ao sol e à chuva.
+                Quadro estrutural em aço com desenho geométrico moderno em barras soldadas e entrecruzadas.
+                Ideal para janelas, fachadas, portões e divisórias arquitetônicas com pintura em Tinta Esmalte Sintético Suvinil Acabamento Fosco (Cor Grafite Claro).
               </p>
 
               <div class="measures-block">
@@ -792,24 +611,24 @@
                 <table class="measures-table">
                   <tbody>
                     <tr>
-                      <td>Largura / Altura</td>
-                      <td>100% sob medida</td>
+                      <td>Dimensões</td>
+                      <td>100% sob medida para o vão</td>
                     </tr>
                     <tr>
-                      <td>Barra vertical</td>
-                      <td>Ø 12 mm ou Ø 16 mm</td>
+                      <td>Quadro perimetral</td>
+                      <td>Cantoneira 3/4" × 1/8" reforçada</td>
                     </tr>
                     <tr>
-                      <td>Barra horizontal</td>
-                      <td>Chata 1" × 3/16"</td>
+                      <td>Trama interna</td>
+                      <td>Barras de aço soldadas (padrão geométrico)</td>
                     </tr>
                     <tr>
-                      <td>Espaçamento</td>
-                      <td>12 cm (padrão segurança)</td>
+                      <td>Pintura / Acabamento</td>
+                      <td>Esmalte Sintético Suvinil Fosco — Grafite Claro</td>
                     </tr>
                     <tr>
-                      <td>Montagem</td>
-                      <td>Atendimento na região de Campo Grande</td>
+                      <td>Aplicação</td>
+                      <td>Fachadas, janelas e painéis decorativos</td>
                     </tr>
                   </tbody>
                 </table>
@@ -819,18 +638,18 @@
                 <button
                   type="button"
                   aria-pressed="false"
-                  aria-label="Adicionar Grade ou Portão Artístico à cotação"
+                  aria-label="Adicionar Painel / Grade Geométrica Sob Medida à cotação"
                   class="btn btn-add-quote"
-                  onclick="toggleQuoteItem('grade-portao', 'Grade & Portão Artístico')"
+                  onclick="toggleQuoteItem('painel-grade-geometrica', 'Painel / Grade Geométrica Sob Medida')"
                 >
                   + Adicionar à Cotação
                 </button>
                 <a
-                  href="https://wa.me/5514998278402?text=Olá!%20Gostaria%20de%20orçar%20uma%20Grade%20%2F%20Portão%20Artístico.%20Posso%20enviar%20as%20medidas%3F"
+                  href="https://wa.me/5514998278402?text=Olá!%20Tenho%20interesse%20no%20Painel%20%2F%20Grade%20Geom%C3%A9trica%20Sob%20Medida%20(Cantoneira%203%2F4%22%20%C3%97%201%2F8%22%2C%20Esmalte%20Sint%C3%A9tico%20Suvinil%20Fosco%20Grafite%20Claro).%20Poderia%20me%20passar%20um%20or%C3%A7amento%3F"
                   target="_blank"
                   rel="noopener noreferrer"
                   class="btn btn-whatsapp btn-sm"
-                  aria-label="Orçar Grade ou Portão via WhatsApp"
+                  aria-label="Orçar Painel / Grade Geométrica via WhatsApp"
                 >
                   Orçar
                 </a>
@@ -838,196 +657,13 @@
             </div>
           </article>
 
-          <!-- ─── CARD 5: Escada / Corrimão Industrial ─── -->
+          <!-- ─── CARD 3: Lixeira Retrátil para Fixação em Muro (Mantida no Catálogo) ─── -->
           <article
             class="product-card"
-            data-category="estruturas"
-            data-id="escada-corrimao"
-            data-title="Escada &amp; Corrimão Industrial"
-            data-measure="Vão e inclinação customizados"
-            role="listitem"
-            aria-label="Escada e Corrimão Industrial"
-          >
-            <div class="card-image-wrap">
-              <img
-                src="./assets/catalog/escada-corrimao.jpg"
-                alt="Render 3D de Escada e Corrimão Industrial com Chapa Xadrez"
-                loading="lazy"
-                width="1000"
-                height="750"
-              />
-              <span class="card-badge">Norma NBR 9077</span>
-            </div>
-
-            <div class="card-body">
-              <div class="card-header-meta">
-                <span class="card-category">Escada · Corrimão · Mezanino</span>
-              </div>
-              <h3 class="card-title">Escada &amp; Corrimão Industrial</h3>
-              <div class="card-spec-tags">
-                <span class="spec-tag">Chapa Xadrez 3 mm</span>
-                <span class="spec-tag">Tubo Ø 1¼" - 1½"</span>
-                <span class="spec-tag">Mezanino &amp; Galpão</span>
-              </div>
-
-              <p class="card-desc">
-                Estrutura de sustentação em tubos pesados e perfis U/I. Degraus em chapa xadrez
-                antiderrapante ou bases para madeira maciça. Corrimãos ergonômicos e guarda-corpos
-                rigorosamente calculados para segurança coletiva em residências, escritórios e barracões.
-              </p>
-
-              <div class="measures-block">
-                <div class="measures-title">
-                  <span>Parâmetros de Projeto</span>
-                  <span>Cálculo por Vão</span>
-                </div>
-                <table class="measures-table">
-                  <tbody>
-                    <tr>
-                      <td>Largura mínima</td>
-                      <td>60 cm / 80 cm / 100 cm</td>
-                    </tr>
-                    <tr>
-                      <td>Espelho do degrau</td>
-                      <td>17 – 19 cm (ergonômico)</td>
-                    </tr>
-                    <tr>
-                      <td>Piso do degrau</td>
-                      <td>25 – 30 cm antiderrapante</td>
-                    </tr>
-                    <tr>
-                      <td>Corrimão</td>
-                      <td>Tubo Ø 1¼" ou Ø 1½"</td>
-                    </tr>
-                    <tr>
-                      <td>Carga estática</td>
-                      <td>Projetado para alta circulação</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-
-              <div class="card-actions-row">
-                <button
-                  type="button"
-                  aria-pressed="false"
-                  aria-label="Adicionar Escada ou Corrimão Industrial à cotação"
-                  class="btn btn-add-quote"
-                  onclick="toggleQuoteItem('escada-corrimao', 'Escada & Corrimão Industrial')"
-                >
-                  + Adicionar à Cotação
-                </button>
-                <a
-                  href="https://wa.me/5514998278402?text=Olá!%20Preciso%20de%20orçamento%20para%20Escada%20%2F%20Corrimão%20Industrial.%20Pode%20me%20ajudar%3F"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="btn btn-whatsapp btn-sm"
-                  aria-label="Orçar Escada ou Corrimão via WhatsApp"
-                >
-                  Orçar
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <!-- ─── CARD 6: Suporte Mural para TV / Painel ─── -->
-          <article
-            class="product-card"
-            data-category="especiais"
-            data-id="suporte-tv-painel"
-            data-title="Suporte Mural para TV &amp; Painel"
-            data-measure="Até 85 polegadas / 80 kg"
-            role="listitem"
-            aria-label="Suporte Mural para TV e Painel"
-          >
-            <div class="card-image-wrap">
-              <img
-                src="./assets/catalog/suporte-tv-painel.jpg"
-                alt="Render 3D de Suporte Mural Reforçado para TV e Painel"
-                loading="lazy"
-                width="1000"
-                height="750"
-              />
-              <span class="card-badge">Carga Pesada</span>
-            </div>
-
-            <div class="card-body">
-              <div class="card-header-meta">
-                <span class="card-category">Suporte Mural · TV · Painel</span>
-              </div>
-              <h3 class="card-title">Suporte Mural para TV &amp; Painel</h3>
-              <div class="card-spec-tags">
-                <span class="spec-tag">Barra 2" x 1/4"</span>
-                <span class="spec-tag">Cantoneira 1½"</span>
-                <span class="spec-tag">Alvenaria &amp; Drywall</span>
-              </div>
-
-              <p class="card-desc">
-                Estrutura de ancoragem pesada para suportar televisores de grandes dimensões (até 85"),
-                painéis ripados de marcenaria ou prateleiras flutuantes em balanço. Fabricado com travessas
-                de chapa grossa e furos oblongos que facilitam o nivelamento milimétrico na parede.
-              </p>
-
-              <div class="measures-block">
-                <div class="measures-title">
-                  <span>Capacidade Estrutural</span>
-                  <span>Carga: até 80kg</span>
-                </div>
-                <table class="measures-table">
-                  <tbody>
-                    <tr>
-                      <td>Compatibilidade TV</td>
-                      <td>Telas de 50" a 85"</td>
-                    </tr>
-                    <tr>
-                      <td>Barra principal</td>
-                      <td>Chata 2" × ¼" (aço 1020)</td>
-                    </tr>
-                    <tr>
-                      <td>Reforço traseiro</td>
-                      <td>Cantoneira 1½" × ⅛"</td>
-                    </tr>
-                    <tr>
-                      <td>Acabamento</td>
-                      <td>Esmalte preto acetinado</td>
-                    </tr>
-                    <tr>
-                      <td>Fixação</td>
-                      <td>Chumbadores / buchas especiais</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-
-              <div class="card-actions-row">
-                <button
-                  type="button"
-                  aria-pressed="false"
-                  aria-label="Adicionar Suporte Mural para TV e Painel à cotação"
-                  class="btn btn-add-quote"
-                  onclick="toggleQuoteItem('suporte-tv-painel', 'Suporte Mural para TV & Painel')"
-                >
-                  + Adicionar à Cotação
-                </button>
-                <a
-                  href="https://wa.me/5514998278402?text=Olá!%20Tenho%20interesse%20no%20Suporte%20Mural%20para%20TV%20%2F%20Painel.%20Pode%20me%20passar%20um%20orçamento%3F"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="btn btn-whatsapp btn-sm"
-                  aria-label="Orçar Suporte de TV via WhatsApp"
-                >
-                  Orçar
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <!-- ─── CARD 7: Lixeira Retrátil para Fixação em Muro (Produto Real) ─── -->
-          <article
-            class="product-card"
-            data-category="especiais"
+            data-category="seguranca-grades"
             data-id="lixeira-retratil"
             data-title="Lixeira Retrátil para Fixação em Muro"
+            data-material="Metalon 20×20 mm (Chapa 18) e ferro maciço 1/4&quot; — Tinta Esmalte Sintético Suvinil Acabamento Fosco (Cor Grafite Claro)"
             data-measure="50 × 48 × 25 cm — metalon 20 × 20 mm, chapa 18"
             role="listitem"
             aria-label="Lixeira Retrátil para Fixação em Muro"
@@ -1050,20 +686,19 @@
 
             <div class="card-body">
               <div class="card-header-meta">
-                <span class="card-category">Utilidades &amp; Segurança Urbana</span>
+                <span class="card-category">Utilidades &amp; Segurança · Metalon 20×20 Ch. 18</span>
               </div>
               <h3 class="card-title">Lixeira Retrátil para Muro</h3>
               <div class="card-spec-tags">
-                <span class="spec-tag">Metalon 20x20 Ch. 18</span>
+                <span class="spec-tag spec-tag--material">Metalon 20×20 Ch. 18</span>
                 <span class="spec-tag">Ferro Maciço 1/4"</span>
-                <span class="spec-tag">Esmalte Grafite</span>
+                <span class="spec-tag">Esmalte Suvinil Grafite Claro Fosco</span>
               </div>
 
               <p class="card-desc">
                 Lixeira articulada retrátil projetada para fixação direta em muros ou fachadas residenciais e comerciais.
-                Fabricada em perfil metalon 20×20 mm (chapa 18 de alta espessura) com gradeamento e fundo em ferro maciço 1/4" (6,35 mm).
-                Sistema retrátil que recolhe rente à parede quando desocupada, liberando a calçada e prevenindo colisões de pedestres e veículos.
-                Pintura protetiva em esmalte sintético grafite de fino acabamento anticorrosivo.
+                Fabricada em perfil metalon 20×20 mm (chapa 18) com gradeamento e fundo em ferro maciço 1/4" (6,35 mm) e acabamento em Tinta Esmalte Sintético Suvinil Fosco (Cor Grafite Claro).
+                Recolhe rente à parede quando desocupada, liberando a calçada e prevenindo colisões.
               </p>
 
               <div class="measures-block">
@@ -1074,16 +709,8 @@
                 <table class="measures-table">
                   <tbody>
                     <tr>
-                      <td>Comprimento</td>
-                      <td>50 cm</td>
-                    </tr>
-                    <tr>
-                      <td>Largura (aberta)</td>
-                      <td>48 cm</td>
-                    </tr>
-                    <tr>
-                      <td>Altura do cesto</td>
-                      <td>25 cm</td>
+                      <td>Dimensões (C × L × A)</td>
+                      <td>50 × 48 × 25 cm</td>
                     </tr>
                     <tr>
                       <td>Quadro estrutural</td>
@@ -1094,8 +721,8 @@
                       <td>Ferro maciço redondo Ø 1/4" (6,35 mm)</td>
                     </tr>
                     <tr>
-                      <td>Acabamento</td>
-                      <td>Esmalte sintético grafite</td>
+                      <td>Pintura / Acabamento</td>
+                      <td>Esmalte Sintético Suvinil Fosco — Grafite Claro</td>
                     </tr>
                     <tr>
                       <td>Fixação</td>
@@ -1111,12 +738,12 @@
                   aria-pressed="false"
                   aria-label="Adicionar Lixeira Retrátil para Muro à cotação"
                   class="btn btn-add-quote"
-                  onclick="toggleQuoteItem('lixeira-retratil', 'Lixeira Retrátil para Muro')"
+                  onclick="toggleQuoteItem('lixeira-retratil', 'Lixeira Retrátil para Fixação em Muro')"
                 >
                   + Adicionar à Cotação
                 </button>
                 <a
-                  href="https://wa.me/5514998278402?text=Olá!%20Tenho%20interesse%20na%20Lixeira%20Retrátil%20para%20Muro%20(50x48x25cm%20em%20metalon%2020x20%20chapa%2018%20e%20ferro%201%2F4%20grafite).%20Poderia%20me%20passar%20um%20orçamento%3F"
+                  href="https://wa.me/5514998278402?text=Olá!%20Tenho%20interesse%20na%20Lixeira%20Retrátil%20para%20Muro%20(50x48x25cm%20em%20metalon%2020x20%20chapa%2018%20e%20ferro%201%2F4%2C%20Esmalte%20Sintético%20Suvinil%20Fosco%20Grafite%20Claro).%20Poderia%20me%20passar%20um%20orçamento%3F"
                   target="_blank"
                   rel="noopener noreferrer"
                   class="btn btn-whatsapp btn-sm"
@@ -1127,6 +754,1130 @@
               </div>
             </div>
           </article>
+
+          <!-- ═══════════════════════════════════════════
+               LINHA ROBUSTA / ESTRUTURAL — Metalon 30×20 mm (Chapa 20)
+          ═══════════════════════════════════════════ -->
+
+          <!-- ─── CARD 4: Rack Industrial Estrutural com Reforço em X ─── -->
+          <article
+            class="product-card"
+            data-category="racks-mesas"
+            data-id="rack-industrial-x"
+            data-title="Rack Industrial Estrutural com Reforço em X"
+            data-material="Metalon 30×20 mm (Chapa 20) — Tinta Esmalte Sintético Suvinil Acabamento Fosco (Cor Grafite Claro) e Madeira Amadeirada"
+            data-measure="180 × 55 × 40 cm (sob medida) — Metalon 30×20 mm, chapa 20"
+            role="listitem"
+            aria-label="Rack Industrial Estrutural com Reforço em X"
+          >
+            <div class="card-image-wrap">
+              <img
+                src="./assets/armario-tv-opcao02.jpg"
+                alt="Rack Industrial Estrutural com Reforço em X em metalon 30x20 e madeira amadeirada"
+                loading="lazy"
+                width="960"
+                height="1200"
+              />
+              <span class="card-badge">Linha Robusta</span>
+            </div>
+
+            <div class="card-body">
+              <div class="card-header-meta">
+                <span class="card-category">Linha Robusta · Metalon 30×20 Ch. 20</span>
+              </div>
+              <h3 class="card-title">Rack Industrial Estrutural com Reforço em X</h3>
+              <div class="card-spec-tags">
+                <span class="spec-tag spec-tag--material">Metalon 30×20 Ch. 20</span>
+                <span class="spec-tag">Travamento em X</span>
+                <span class="spec-tag">Esmalte Suvinil Grafite Claro Fosco</span>
+              </div>
+
+              <p class="card-desc">
+                Estrutura robusta em metalon 30×20 mm (chapa 20) para máxima rigidez e suporte de TVs de grande porte e eletrônicos.
+                Conta com travamentos laterais e divisórias internas em "X", tampo e base em madeira amadeirada e pintura em Tinta Esmalte Sintético Suvinil Fosco (Cor Grafite Claro).
+              </p>
+
+              <div class="measures-block">
+                <div class="measures-title">
+                  <span>Especificações Técnicas</span>
+                  <span>Sob Medida</span>
+                </div>
+                <table class="measures-table">
+                  <tbody>
+                    <tr>
+                      <td>Medidas de ref.</td>
+                      <td>180 × 55 × 40 cm (L × A × P)</td>
+                    </tr>
+                    <tr>
+                      <td>Perfil estrutural</td>
+                      <td>Metalon 30×20 mm — chapa 20</td>
+                    </tr>
+                    <tr>
+                      <td>Reforço</td>
+                      <td>Travamento lateral e interno em X</td>
+                    </tr>
+                    <tr>
+                      <td>Planos</td>
+                      <td>Tampo e base em madeira amadeirada</td>
+                    </tr>
+                    <tr>
+                      <td>Pintura / Acabamento</td>
+                      <td>Esmalte Sintético Suvinil Fosco — Grafite Claro</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <div class="card-actions-row">
+                <button
+                  type="button"
+                  aria-pressed="false"
+                  aria-label="Adicionar Rack Industrial Estrutural com Reforço em X à cotação"
+                  class="btn btn-add-quote"
+                  onclick="toggleQuoteItem('rack-industrial-x', 'Rack Industrial Estrutural com Reforço em X')"
+                >
+                  + Adicionar à Cotação
+                </button>
+                <a
+                  href="https://wa.me/5514998278402?text=Olá!%20Tenho%20interesse%20no%20Rack%20Industrial%20Estrutural%20com%20Refor%C3%A7o%20em%20X%20(Metalon%2030%C3%9720%20mm%20%E2%80%94%20Chapa%2020%2C%20Esmalte%20Sint%C3%A9tico%20Suvinil%20Fosco%20Grafite%20Claro).%20Poderia%20me%20passar%20um%20or%C3%A7amento%3F"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-whatsapp btn-sm"
+                  aria-label="Orçar Rack Industrial Estrutural com Reforço em X via WhatsApp"
+                >
+                  Orçar
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ─── CARD 5: Rack Industrial com Extremidades Ripadas e Gaveteiro Central ─── -->
+          <article
+            class="product-card"
+            data-category="racks-mesas"
+            data-id="rack-gaveteiro-ripado"
+            data-title="Rack Industrial com Extremidades Ripadas e Gaveteiro Central"
+            data-material="Metalon 30×20 mm (Chapa 20) — Tinta Esmalte Sintético Suvinil Acabamento Fosco (Cor Grafite Claro) e 2 Gavetas em Madeira"
+            data-measure="180 × 55 × 40 cm (sob medida) — Metalon 30×20 mm, chapa 20"
+            role="listitem"
+            aria-label="Rack Industrial com Extremidades Ripadas e Gaveteiro Central"
+          >
+            <div class="card-image-wrap">
+              <img
+                src="./assets/rack-gaveteiro-ripado.jpg"
+                alt="Rack Industrial com Extremidades Ripadas em aço e Gaveteiro Central de 2 gavetas"
+                loading="lazy"
+                width="1280"
+                height="720"
+              />
+              <span class="card-badge">Linha Robusta</span>
+            </div>
+
+            <div class="card-body">
+              <div class="card-header-meta">
+                <span class="card-category">Linha Robusta · Metalon 30×20 Ch. 20</span>
+              </div>
+              <h3 class="card-title">Rack Industrial com Extremidades Ripadas e Gaveteiro Central</h3>
+              <div class="card-spec-tags">
+                <span class="spec-tag spec-tag--material">Metalon 30×20 Ch. 20</span>
+                <span class="spec-tag">Extremidades Ripadas</span>
+                <span class="spec-tag">2 Gavetas Madeira</span>
+                <span class="spec-tag">Esmalte Suvinil Grafite Claro Fosco</span>
+              </div>
+
+              <p class="card-desc">
+                Estrutura em metalon 30×20 mm (chapa 20) com extremidades em barras verticais ripadas de aço,
+                tampo e base em madeira, módulo gaveteiro central com 2 gavetas e pintura em Tinta Esmalte Sintético Suvinil Fosco (Cor Grafite Claro).
+              </p>
+
+              <div class="measures-block">
+                <div class="measures-title">
+                  <span>Especificações Técnicas</span>
+                  <span>Sob Medida</span>
+                </div>
+                <table class="measures-table">
+                  <tbody>
+                    <tr>
+                      <td>Medidas de ref.</td>
+                      <td>180 × 55 × 40 cm (L × A × P)</td>
+                    </tr>
+                    <tr>
+                      <td>Perfil estrutural</td>
+                      <td>Metalon 30×20 mm — chapa 20</td>
+                    </tr>
+                    <tr>
+                      <td>Extremidades</td>
+                      <td>Barras verticais ripadas em aço</td>
+                    </tr>
+                    <tr>
+                      <td>Módulo central</td>
+                      <td>Gaveteiro em madeira com 2 gavetas</td>
+                    </tr>
+                    <tr>
+                      <td>Pintura / Acabamento</td>
+                      <td>Esmalte Sintético Suvinil Fosco — Grafite Claro</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <div class="card-actions-row">
+                <button
+                  type="button"
+                  aria-pressed="false"
+                  aria-label="Adicionar Rack Industrial com Extremidades Ripadas e Gaveteiro Central à cotação"
+                  class="btn btn-add-quote"
+                  onclick="toggleQuoteItem('rack-gaveteiro-ripado', 'Rack Industrial com Extremidades Ripadas e Gaveteiro Central')"
+                >
+                  + Adicionar à Cotação
+                </button>
+                <a
+                  href="https://wa.me/5514998278402?text=Olá!%20Tenho%20interesse%20no%20Rack%20Industrial%20com%20Extremidades%20Ripadas%20e%20Gaveteiro%20Central%20(Metalon%2030%C3%9720%20mm%20%E2%80%94%20Chapa%2020%2C%20Esmalte%20Sint%C3%A9tico%20Suvinil%20Fosco%20Grafite%20Claro).%20Poderia%20me%20passar%20um%20or%C3%A7amento%3F"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-whatsapp btn-sm"
+                  aria-label="Orçar Rack Industrial com Gaveteiro Central via WhatsApp"
+                >
+                  Orçar
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ─── CARD 6: Rack Industrial Baixo com Detalhe Ripado Lateral ─── -->
+          <article
+            class="product-card"
+            data-category="racks-mesas"
+            data-id="rack-baixo-ripado"
+            data-title="Rack Industrial Baixo com Detalhe Ripado Lateral"
+            data-material="Metalon 30×20 mm (Chapa 20) — Tinta Esmalte Sintético Suvinil Acabamento Fosco (Cor Grafite Claro) e Pés Niveladores"
+            data-measure="160 × 50 × 40 cm (sob medida) — Metalon 30×20 mm, chapa 20"
+            role="listitem"
+            aria-label="Rack Industrial Baixo com Detalhe Ripado Lateral"
+          >
+            <div class="card-image-wrap card-image-wrap--bottom">
+              <img
+                src="./assets/armario-tv.jpg"
+                alt="Rack Industrial Baixo com Detalhe Ripado Lateral e pés niveladores"
+                loading="lazy"
+                width="735"
+                height="1304"
+              />
+              <span class="card-badge">Linha Robusta</span>
+            </div>
+
+            <div class="card-body">
+              <div class="card-header-meta">
+                <span class="card-category">Linha Robusta · Metalon 30×20 Ch. 20</span>
+              </div>
+              <h3 class="card-title">Rack Industrial Baixo com Detalhe Ripado Lateral</h3>
+              <div class="card-spec-tags">
+                <span class="spec-tag spec-tag--material">Metalon 30×20 Ch. 20</span>
+                <span class="spec-tag">Ripado Lateral</span>
+                <span class="spec-tag">Pés Niveladores</span>
+                <span class="spec-tag">Esmalte Suvinil Grafite Claro Fosco</span>
+              </div>
+
+              <p class="card-desc">
+                Rack baixo para TV em metalon 30×20 mm (chapa 20) com detalhe ripado em barras paralelas na lateral direita,
+                dois planos em madeira amadeirada, pés niveladores reguláveis e acabamento em Tinta Esmalte Sintético Suvinil Fosco (Cor Grafite Claro).
+              </p>
+
+              <div class="measures-block">
+                <div class="measures-title">
+                  <span>Especificações Técnicas</span>
+                  <span>Sob Medida</span>
+                </div>
+                <table class="measures-table">
+                  <tbody>
+                    <tr>
+                      <td>Medidas de ref.</td>
+                      <td>160 × 50 × 40 cm (L × A × P)</td>
+                    </tr>
+                    <tr>
+                      <td>Perfil estrutural</td>
+                      <td>Metalon 30×20 mm — chapa 20</td>
+                    </tr>
+                    <tr>
+                      <td>Detalhe lateral</td>
+                      <td>Ripado metálico na lateral direita</td>
+                    </tr>
+                    <tr>
+                      <td>Prateleiras &amp; Base</td>
+                      <td>2 planos em madeira + pés niveladores</td>
+                    </tr>
+                    <tr>
+                      <td>Pintura / Acabamento</td>
+                      <td>Esmalte Sintético Suvinil Fosco — Grafite Claro</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <div class="card-actions-row">
+                <button
+                  type="button"
+                  aria-pressed="false"
+                  aria-label="Adicionar Rack Industrial Baixo com Detalhe Ripado Lateral à cotação"
+                  class="btn btn-add-quote"
+                  onclick="toggleQuoteItem('rack-baixo-ripado', 'Rack Industrial Baixo com Detalhe Ripado Lateral')"
+                >
+                  + Adicionar à Cotação
+                </button>
+                <a
+                  href="https://wa.me/5514998278402?text=Olá!%20Tenho%20interesse%20no%20Rack%20Industrial%20Baixo%20com%20Detalhe%20Ripado%20Lateral%20(Metalon%2030%C3%9720%20mm%20%E2%80%94%20Chapa%2020%2C%20Esmalte%20Sint%C3%A9tico%20Suvinil%20Fosco%20Grafite%20Claro).%20Poderia%20me%20passar%20um%20or%C3%A7amento%3F"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-whatsapp btn-sm"
+                  aria-label="Orçar Rack Industrial Baixo via WhatsApp"
+                >
+                  Orçar
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ─── CARD 7: Banco Industrial com Assento Ripado em Madeira ─── -->
+          <article
+            class="product-card"
+            data-category="prateleiras-bancos"
+            data-id="banco-industrial-ripado"
+            data-title="Banco Industrial com Assento Ripado em Madeira"
+            data-material="Metalon 30×20 mm (Chapa 20) — Tinta Esmalte Sintético Suvinil Acabamento Fosco (Cor Grafite Claro) e Madeira Tratada"
+            data-measure="140 × 78 × 45 cm (sob medida) — Metalon 30×20 mm, chapa 20"
+            role="listitem"
+            aria-label="Banco Industrial com Assento Ripado em Madeira"
+          >
+            <div class="card-image-wrap">
+              <img
+                src="./assets/banco-industrial-ripado.jpg"
+                alt="Banco Industrial com Assento Ripado em Madeira e encosto assimétrico"
+                loading="lazy"
+                width="720"
+                height="840"
+              />
+              <span class="card-badge">Linha Robusta</span>
+            </div>
+
+            <div class="card-body">
+              <div class="card-header-meta">
+                <span class="card-category">Linha Robusta · Metalon 30×20 Ch. 20</span>
+              </div>
+              <h3 class="card-title">Banco Industrial com Assento Ripado em Madeira</h3>
+              <div class="card-spec-tags">
+                <span class="spec-tag spec-tag--material">Metalon 30×20 Ch. 20</span>
+                <span class="spec-tag">Encosto Assimétrico</span>
+                <span class="spec-tag">Madeira Tratada</span>
+                <span class="spec-tag">Esmalte Suvinil Grafite Claro Fosco</span>
+              </div>
+
+              <p class="card-desc">
+                Estrutura reforçada em metalon 30×20 mm (chapa 20) com lateral geométrica em barras paralelas,
+                encosto assimétrico de design moderno, assento em ripas de madeira tratada e acabamento em Tinta Esmalte Sintético Suvinil Fosco (Cor Grafite Claro).
+              </p>
+
+              <div class="measures-block">
+                <div class="measures-title">
+                  <span>Especificações Técnicas</span>
+                  <span>Interno / Externo</span>
+                </div>
+                <table class="measures-table">
+                  <tbody>
+                    <tr>
+                      <td>Medidas de ref.</td>
+                      <td>140 × 78 × 45 cm (L × A × P)</td>
+                    </tr>
+                    <tr>
+                      <td>Perfil estrutural</td>
+                      <td>Metalon 30×20 mm — chapa 20</td>
+                    </tr>
+                    <tr>
+                      <td>Assento</td>
+                      <td>Ripas em madeira tratada</td>
+                    </tr>
+                    <tr>
+                      <td>Design</td>
+                      <td>Encosto assimétrico + apoio lateral</td>
+                    </tr>
+                    <tr>
+                      <td>Pintura / Acabamento</td>
+                      <td>Esmalte Sintético Suvinil Fosco — Grafite Claro</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <div class="card-actions-row">
+                <button
+                  type="button"
+                  aria-pressed="false"
+                  aria-label="Adicionar Banco Industrial com Assento Ripado em Madeira à cotação"
+                  class="btn btn-add-quote"
+                  onclick="toggleQuoteItem('banco-industrial-ripado', 'Banco Industrial com Assento Ripado em Madeira')"
+                >
+                  + Adicionar à Cotação
+                </button>
+                <a
+                  href="https://wa.me/5514998278402?text=Olá!%20Tenho%20interesse%20no%20Banco%20Industrial%20com%20Assento%20Ripado%20em%20Madeira%20(Metalon%2030%C3%9720%20mm%20%E2%80%94%20Chapa%2020%2C%20Esmalte%20Sint%C3%A9tico%20Suvinil%20Fosco%20Grafite%20Claro).%20Poderia%20me%20passar%20um%20or%C3%A7amento%3F"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-whatsapp btn-sm"
+                  aria-label="Orçar Banco Industrial com Assento Ripado via WhatsApp"
+                >
+                  Orçar
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ═══════════════════════════════════════════
+               LINHA MÓVEIS & DECORAÇÃO — Metalon 20×20 mm (Chapa 18)
+          ═══════════════════════════════════════════ -->
+
+          <!-- ─── CARD 8: Mesa Lateral / Banqueta Industrial Torcida ─── -->
+          <article
+            class="product-card"
+            data-category="racks-mesas"
+            data-id="mesa-lateral-torcida"
+            data-title="Mesa Lateral / Banqueta Industrial Torcida"
+            data-material="Metalon 20×20 mm (Chapa 18) com hastes em aço carbono — Tinta Esmalte Sintético Suvinil Acabamento Fosco (Cor Grafite Claro) e Madeira Maciça"
+            data-measure="35 × 35 × 50 cm (sob medida) — Metalon 20×20 mm, chapa 18"
+            role="listitem"
+            aria-label="Mesa Lateral / Banqueta Industrial Torcida"
+          >
+            <div class="card-image-wrap">
+              <img
+                src="./assets/banqueta-torcida.jpg"
+                alt="Mesa Lateral / Banqueta Industrial Torcida com efeito helicoidal e tampo de madeira"
+                loading="lazy"
+                width="640"
+                height="760"
+              />
+              <span class="card-badge">Design Helicoidal</span>
+            </div>
+
+            <div class="card-body">
+              <div class="card-header-meta">
+                <span class="card-category">Linha Móveis · Metalon 20×20 Ch. 18</span>
+              </div>
+              <h3 class="card-title">Mesa Lateral / Banqueta Industrial Torcida</h3>
+              <div class="card-spec-tags">
+                <span class="spec-tag spec-tag--material">Metalon 20×20 Ch. 18</span>
+                <span class="spec-tag">Hastes Inclinadas</span>
+                <span class="spec-tag">Madeira Maciça</span>
+                <span class="spec-tag">Esmalte Suvinil Grafite Claro Fosco</span>
+              </div>
+
+              <p class="card-desc">
+                Peça de design geométrico torcido em aço carbono com quadros em metalon 20×20 mm (chapa 18),
+                hastes inclinadas em efeito espiral, tampo em madeira maciça e acabamento em Tinta Esmalte Sintético Suvinil Fosco (Cor Grafite Claro).
+              </p>
+
+              <div class="measures-block">
+                <div class="measures-title">
+                  <span>Especificações Técnicas</span>
+                  <span>Sob Medida</span>
+                </div>
+                <table class="measures-table">
+                  <tbody>
+                    <tr>
+                      <td>Medidas de ref.</td>
+                      <td>35 × 35 × 50 cm (L × P × A)</td>
+                    </tr>
+                    <tr>
+                      <td>Quadros base/topo</td>
+                      <td>Metalon 20×20 mm — chapa 18</td>
+                    </tr>
+                    <tr>
+                      <td>Estrutura lateral</td>
+                      <td>Hastes em aço carbono (efeito torcido)</td>
+                    </tr>
+                    <tr>
+                      <td>Tampo</td>
+                      <td>Madeira maciça tratada</td>
+                    </tr>
+                    <tr>
+                      <td>Pintura / Acabamento</td>
+                      <td>Esmalte Sintético Suvinil Fosco — Grafite Claro</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <div class="card-actions-row">
+                <button
+                  type="button"
+                  aria-pressed="false"
+                  aria-label="Adicionar Mesa Lateral / Banqueta Industrial Torcida à cotação"
+                  class="btn btn-add-quote"
+                  onclick="toggleQuoteItem('mesa-lateral-torcida', 'Mesa Lateral / Banqueta Industrial Torcida')"
+                >
+                  + Adicionar à Cotação
+                </button>
+                <a
+                  href="https://wa.me/5514998278402?text=Olá!%20Tenho%20interesse%20na%20Mesa%20Lateral%20%2F%20Banqueta%20Industrial%20Torcida%20(Metalon%2020%C3%9720%20mm%20%E2%80%94%20Chapa%2018%2C%20Esmalte%20Sint%C3%A9tico%20Suvinil%20Fosco%20Grafite%20Claro).%20Poderia%20me%20passar%20um%20or%C3%A7amento%3F"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-whatsapp btn-sm"
+                  aria-label="Orçar Mesa Lateral / Banqueta Torcida via WhatsApp"
+                >
+                  Orçar
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ─── CARD 9: Mesinha de Centro Industrial Ripada ─── -->
+          <article
+            class="product-card"
+            data-category="racks-mesas"
+            data-id="mesinha-centro-ripada"
+            data-title="Mesinha de Centro Industrial Ripada"
+            data-material="Metalon 20×20 mm (Chapa 18) — Tinta Esmalte Sintético Suvinil Acabamento Fosco (Cor Grafite Claro) e Tampo em Madeira"
+            data-measure="70 × 70 × 45 cm (sob medida) — Metalon 20×20 mm, chapa 18"
+            role="listitem"
+            aria-label="Mesinha de Centro Industrial Ripada"
+          >
+            <div class="card-image-wrap">
+              <img
+                src="./assets/mesinha-de-centro-industrial.jpg"
+                alt="Mesinha de Centro Industrial Ripada em metalon 20x20 e tampo em madeira"
+                loading="lazy"
+                width="720"
+                height="935"
+              />
+              <span class="card-badge">Sob Medida</span>
+            </div>
+
+            <div class="card-body">
+              <div class="card-header-meta">
+                <span class="card-category">Linha Móveis · Metalon 20×20 Ch. 18</span>
+              </div>
+              <h3 class="card-title">Mesinha de Centro Industrial Ripada</h3>
+              <div class="card-spec-tags">
+                <span class="spec-tag spec-tag--material">Metalon 20×20 Ch. 18</span>
+                <span class="spec-tag">Lateral Ripada</span>
+                <span class="spec-tag">Tampo Madeira</span>
+                <span class="spec-tag">Esmalte Suvinil Grafite Claro Fosco</span>
+              </div>
+
+              <p class="card-desc">
+                Mesa de centro quadrada em metalon 20×20 mm (chapa 18) com tampo em madeira amadeirada, lateral
+                em barras paralelas ripadas e pintura em Tinta Esmalte Sintético Suvinil Fosco (Cor Grafite Claro).
+              </p>
+
+              <div class="measures-block">
+                <div class="measures-title">
+                  <span>Especificações Técnicas</span>
+                  <span>Sob Medida</span>
+                </div>
+                <table class="measures-table">
+                  <tbody>
+                    <tr>
+                      <td>Medidas de ref.</td>
+                      <td>70 × 70 × 45 cm (L × P × A)</td>
+                    </tr>
+                    <tr>
+                      <td>Perfil estrutural</td>
+                      <td>Metalon 20×20 mm — chapa 18</td>
+                    </tr>
+                    <tr>
+                      <td>Detalhe</td>
+                      <td>Lateral em barras paralelas ripadas</td>
+                    </tr>
+                    <tr>
+                      <td>Tampo</td>
+                      <td>Madeira amadeirada embutida</td>
+                    </tr>
+                    <tr>
+                      <td>Pintura / Acabamento</td>
+                      <td>Esmalte Sintético Suvinil Fosco — Grafite Claro</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <div class="card-actions-row">
+                <button
+                  type="button"
+                  aria-pressed="false"
+                  aria-label="Adicionar Mesinha de Centro Industrial Ripada à cotação"
+                  class="btn btn-add-quote"
+                  onclick="toggleQuoteItem('mesinha-centro-ripada', 'Mesinha de Centro Industrial Ripada')"
+                >
+                  + Adicionar à Cotação
+                </button>
+                <a
+                  href="https://wa.me/5514998278402?text=Olá!%20Tenho%20interesse%20na%20Mesinha%20de%20Centro%20Industrial%20Ripada%20(Metalon%2020%C3%9720%20mm%20%E2%80%94%20Chapa%2018%2C%20Esmalte%20Sint%C3%A9tico%20Suvinil%20Fosco%20Grafite%20Claro).%20Poderia%20me%20passar%20um%20or%C3%A7amento%3F"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-whatsapp btn-sm"
+                  aria-label="Orçar Mesinha de Centro Industrial Ripada via WhatsApp"
+                >
+                  Orçar
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ─── CARD 10: Estante Industrial Assimétrica com Nichos e Adega ─── -->
+          <article
+            class="product-card"
+            data-category="estantes-aparadores"
+            data-id="estante-assimetrica-adega"
+            data-title="Estante Industrial Assimétrica com Nichos e Adega"
+            data-material="Metalon 20×20 mm (Chapa 18) — Tinta Esmalte Sintético Suvinil Acabamento Fosco (Cor Grafite Claro) e Nichos Amadeirados"
+            data-measure="140 × 210 × 35 cm (sob medida) — Metalon 20×20 mm, chapa 18"
+            role="listitem"
+            aria-label="Estante Industrial Assimétrica com Nichos e Adega"
+          >
+            <div class="card-image-wrap card-image-wrap--contain">
+              <img
+                src="./assets/estante-industrial-nichos.jpg"
+                alt="Estante Industrial Assimétrica com Nichos e Adega em metalon 20x20"
+                loading="lazy"
+                width="1024"
+                height="1536"
+              />
+              <span class="card-badge">Destaque</span>
+            </div>
+
+            <div class="card-body">
+              <div class="card-header-meta">
+                <span class="card-category">Linha Móveis · Metalon 20×20 Ch. 18</span>
+              </div>
+              <h3 class="card-title">Estante Industrial Assimétrica com Nichos e Adega</h3>
+              <div class="card-spec-tags">
+                <span class="spec-tag spec-tag--material">Metalon 20×20 Ch. 18</span>
+                <span class="spec-tag">Nichos + Adega</span>
+                <span class="spec-tag">Esmalte Suvinil Grafite Claro Fosco</span>
+              </div>
+
+              <p class="card-desc">
+                Estrutura alta em metalon 20×20 mm (chapa 18) com composição assimétrica de nichos amadeirados,
+                detalhes ripados verticais em aço, suporte vazado para garrafas e acabamento em Tinta Esmalte Sintético Suvinil Fosco (Cor Grafite Claro).
+              </p>
+
+              <div class="measures-block">
+                <div class="measures-title">
+                  <span>Especificações Técnicas</span>
+                  <span>Sob Medida</span>
+                </div>
+                <table class="measures-table">
+                  <tbody>
+                    <tr>
+                      <td>Medidas de ref.</td>
+                      <td>140 × 210 × 35 cm (L × A × P)</td>
+                    </tr>
+                    <tr>
+                      <td>Perfil estrutural</td>
+                      <td>Metalon 20×20 mm — chapa 18</td>
+                    </tr>
+                    <tr>
+                      <td>Divisões</td>
+                      <td>Nichos amadeirados e ripado vertical</td>
+                    </tr>
+                    <tr>
+                      <td>Diferencial</td>
+                      <td>Suporte vazado integrado para adega</td>
+                    </tr>
+                    <tr>
+                      <td>Pintura / Acabamento</td>
+                      <td>Esmalte Sintético Suvinil Fosco — Grafite Claro</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <div class="card-actions-row">
+                <button
+                  type="button"
+                  aria-pressed="false"
+                  aria-label="Adicionar Estante Industrial Assimétrica com Nichos e Adega à cotação"
+                  class="btn btn-add-quote"
+                  onclick="toggleQuoteItem('estante-assimetrica-adega', 'Estante Industrial Assimétrica com Nichos e Adega')"
+                >
+                  + Adicionar à Cotação
+                </button>
+                <a
+                  href="https://wa.me/5514998278402?text=Olá!%20Tenho%20interesse%20na%20Estante%20Industrial%20Assim%C3%A9trica%20com%20Nichos%20e%20Adega%20(Metalon%2020%C3%9720%20mm%20%E2%80%94%20Chapa%2018%2C%20Esmalte%20Sint%C3%A9tico%20Suvinil%20Fosco%20Grafite%20Claro).%20Poderia%20me%20passar%20um%20or%C3%A7amento%3F"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-whatsapp btn-sm"
+                  aria-label="Orçar Estante Assimétrica com Nichos e Adega via WhatsApp"
+                >
+                  Orçar
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ─── CARD 11: Estante Alta Personalizada com Gabinete Inferior ─── -->
+          <article
+            class="product-card"
+            data-category="estantes-aparadores"
+            data-id="estante-alta-gabinete"
+            data-title="Estante Alta Personalizada com Gabinete Inferior"
+            data-material="Metalon 20×20 mm (Chapa 18) — Tinta Esmalte Sintético Suvinil Acabamento Fosco (Cor Grafite Claro) e Gabinete 4 Portas"
+            data-measure="140 × 246 × 30 cm (sob medida) — Metalon 20×20 mm, chapa 18"
+            role="listitem"
+            aria-label="Estante Alta Personalizada com Gabinete Inferior"
+          >
+            <div class="card-image-wrap card-image-wrap--contain">
+              <img
+                src="./assets/estante-alta-gabinete.jpg"
+                alt="Estante Alta Personalizada com Gabinete Inferior de 2 nichos e 4 portas"
+                loading="lazy"
+                width="720"
+                height="1280"
+              />
+              <span class="card-badge">Sob Medida</span>
+            </div>
+
+            <div class="card-body">
+              <div class="card-header-meta">
+                <span class="card-category">Linha Móveis · Metalon 20×20 Ch. 18</span>
+              </div>
+              <h3 class="card-title">Estante Alta Personalizada com Gabinete Inferior</h3>
+              <div class="card-spec-tags">
+                <span class="spec-tag spec-tag--material">Metalon 20×20 Ch. 18</span>
+                <span class="spec-tag">2 Nichos / 4 Portas</span>
+                <span class="spec-tag">Esmalte Suvinil Grafite Claro Fosco</span>
+              </div>
+
+              <p class="card-desc">
+                Estrutura em metalon 20×20 mm (chapa 18) feita para a sua parede, combinando prateleiras abertas superiores,
+                gabinete inferior de 2 nichos e 4 portas em madeira e pintura em Tinta Esmalte Sintético Suvinil Fosco (Cor Grafite Claro).
+              </p>
+
+              <div class="measures-block">
+                <div class="measures-title">
+                  <span>Especificações Técnicas</span>
+                  <span>Sob Medida</span>
+                </div>
+                <table class="measures-table">
+                  <tbody>
+                    <tr>
+                      <td>Medidas de ref.</td>
+                      <td>140 × 246 × 30 cm (L × A × P)</td>
+                    </tr>
+                    <tr>
+                      <td>Perfil estrutural</td>
+                      <td>Metalon 20×20 mm — chapa 18</td>
+                    </tr>
+                    <tr>
+                      <td>Parte superior</td>
+                      <td>Prateleiras abertas assimétricas</td>
+                    </tr>
+                    <tr>
+                      <td>Gabinete inferior</td>
+                      <td>2 nichos fechados com 4 portas em madeira</td>
+                    </tr>
+                    <tr>
+                      <td>Pintura / Acabamento</td>
+                      <td>Esmalte Sintético Suvinil Fosco — Grafite Claro</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <div class="card-actions-row">
+                <button
+                  type="button"
+                  aria-pressed="false"
+                  aria-label="Adicionar Estante Alta Personalizada com Gabinete Inferior à cotação"
+                  class="btn btn-add-quote"
+                  onclick="toggleQuoteItem('estante-alta-gabinete', 'Estante Alta Personalizada com Gabinete Inferior')"
+                >
+                  + Adicionar à Cotação
+                </button>
+                <a
+                  href="https://wa.me/5514998278402?text=Olá!%20Tenho%20interesse%20na%20Estante%20Alta%20Personalizada%20com%20Gabinete%20Inferior%20(Metalon%2020%C3%9720%20mm%20%E2%80%94%20Chapa%2018%2C%20Esmalte%20Sint%C3%A9tico%20Suvinil%20Fosco%20Grafite%20Claro).%20Poderia%20me%20passar%20um%20or%C3%A7amento%3F"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-whatsapp btn-sm"
+                  aria-label="Orçar Estante Alta Personalizada via WhatsApp"
+                >
+                  Orçar
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ─── CARD 12: Aparador / Bar Industrial Ripado ─── -->
+          <article
+            class="product-card"
+            data-category="estantes-aparadores"
+            data-id="aparador-bar-ripado"
+            data-title="Aparador / Bar Industrial Ripado"
+            data-material="Metalon 20×20 mm (Chapa 18) — Tinta Esmalte Sintético Suvinil Acabamento Fosco (Cor Grafite Claro) e Prateleira Mista"
+            data-measure="120 × 85 × 40 cm (sob medida) — Metalon 20×20 mm, chapa 18"
+            role="listitem"
+            aria-label="Aparador / Bar Industrial Ripado"
+          >
+            <div class="card-image-wrap card-image-wrap--contain">
+              <img
+                src="./assets/mesanino-industrial.jpg"
+                alt="Aparador / Bar Industrial Ripado em metalon 20x20 e madeira"
+                loading="lazy"
+                width="1200"
+                height="1600"
+              />
+              <span class="card-badge">Bar &amp; Gourmet</span>
+            </div>
+
+            <div class="card-body">
+              <div class="card-header-meta">
+                <span class="card-category">Linha Móveis · Metalon 20×20 Ch. 18</span>
+              </div>
+              <h3 class="card-title">Aparador / Bar Industrial Ripado</h3>
+              <div class="card-spec-tags">
+                <span class="spec-tag spec-tag--material">Metalon 20×20 Ch. 18</span>
+                <span class="spec-tag">Laterais Ripadas</span>
+                <span class="spec-tag">Prateleira Mista</span>
+                <span class="spec-tag">Esmalte Suvinil Grafite Claro Fosco</span>
+              </div>
+
+              <p class="card-desc">
+                Aparador bar em metalon 20×20 mm (chapa 18) com laterais em barras ripadas, tampo superior em madeira,
+                prateleira inferior mista para taças e bebidas e acabamento em Tinta Esmalte Sintético Suvinil Fosco (Cor Grafite Claro).
+              </p>
+
+              <div class="measures-block">
+                <div class="measures-title">
+                  <span>Especificações Técnicas</span>
+                  <span>Sob Medida</span>
+                </div>
+                <table class="measures-table">
+                  <tbody>
+                    <tr>
+                      <td>Medidas de ref.</td>
+                      <td>120 × 85 × 40 cm (L × A × P)</td>
+                    </tr>
+                    <tr>
+                      <td>Perfil estrutural</td>
+                      <td>Metalon 20×20 mm — chapa 18</td>
+                    </tr>
+                    <tr>
+                      <td>Laterais</td>
+                      <td>Barras verticais ripadas em aço</td>
+                    </tr>
+                    <tr>
+                      <td>Prateleira inferior</td>
+                      <td>Mista (madeira + gradeado metálico)</td>
+                    </tr>
+                    <tr>
+                      <td>Pintura / Acabamento</td>
+                      <td>Esmalte Sintético Suvinil Fosco — Grafite Claro</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <div class="card-actions-row">
+                <button
+                  type="button"
+                  aria-pressed="false"
+                  aria-label="Adicionar Aparador / Bar Industrial Ripado à cotação"
+                  class="btn btn-add-quote"
+                  onclick="toggleQuoteItem('aparador-bar-ripado', 'Aparador / Bar Industrial Ripado')"
+                >
+                  + Adicionar à Cotação
+                </button>
+                <a
+                  href="https://wa.me/5514998278402?text=Olá!%20Tenho%20interesse%20no%20Aparador%20%2F%20Bar%20Industrial%20Ripado%20(Metalon%2020%C3%9720%20mm%20%E2%80%94%20Chapa%2018%2C%20Esmalte%20Sint%C3%A9tico%20Suvinil%20Fosco%20Grafite%20Claro).%20Poderia%20me%20passar%20um%20or%C3%A7amento%3F"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-whatsapp btn-sm"
+                  aria-label="Orçar Aparador / Bar Industrial Ripado via WhatsApp"
+                >
+                  Orçar
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ─── CARD 13: Aparador Industrial Base Leque ─── -->
+          <article
+            class="product-card"
+            data-category="estantes-aparadores"
+            data-id="aparador-base-leque"
+            data-title="Aparador Industrial Base Leque"
+            data-material="Metalon 20×20 mm (Chapa 18) e hastes em aço carbono — Tinta Esmalte Sintético Suvinil Acabamento Fosco (Cor Grafite Claro)"
+            data-measure="100 × 80 × 30 cm (sob medida) — Metalon 20×20 mm, chapa 18"
+            role="listitem"
+            aria-label="Aparador Industrial Base Leque"
+          >
+            <div class="card-image-wrap card-image-wrap--contain">
+              <img
+                src="./assets/mesanino.jpg"
+                alt="Aparador Industrial Base Leque em aço carbono com tampo em madeira"
+                loading="lazy"
+                width="345"
+                height="460"
+              />
+              <span class="card-badge">Hall &amp; Corredor</span>
+            </div>
+
+            <div class="card-body">
+              <div class="card-header-meta">
+                <span class="card-category">Linha Móveis · Metalon 20×20 Ch. 18</span>
+              </div>
+              <h3 class="card-title">Aparador Industrial Base Leque</h3>
+              <div class="card-spec-tags">
+                <span class="spec-tag spec-tag--material">Metalon 20×20 Ch. 18</span>
+                <span class="spec-tag">Base Leque</span>
+                <span class="spec-tag">Esmalte Suvinil Grafite Claro Fosco</span>
+              </div>
+
+              <p class="card-desc">
+                Aparador estreito com estrutura geométrica em leque em aço carbono, tampo em madeira e pintura em Tinta Esmalte Sintético Suvinil Fosco (Cor Grafite Claro),
+                ideal para halls de entrada, corredores e salas de jantar.
+              </p>
+
+              <div class="measures-block">
+                <div class="measures-title">
+                  <span>Especificações Técnicas</span>
+                  <span>Sob Medida</span>
+                </div>
+                <table class="measures-table">
+                  <tbody>
+                    <tr>
+                      <td>Medidas de ref.</td>
+                      <td>100 × 80 × 30 cm (L × A × P)</td>
+                    </tr>
+                    <tr>
+                      <td>Quadro superior/base</td>
+                      <td>Metalon 20×20 mm — chapa 18</td>
+                    </tr>
+                    <tr>
+                      <td>Pés</td>
+                      <td>Hastes convergentes em formato leque</td>
+                    </tr>
+                    <tr>
+                      <td>Tampo</td>
+                      <td>Madeira amadeirada embutida</td>
+                    </tr>
+                    <tr>
+                      <td>Pintura / Acabamento</td>
+                      <td>Esmalte Sintético Suvinil Fosco — Grafite Claro</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <div class="card-actions-row">
+                <button
+                  type="button"
+                  aria-pressed="false"
+                  aria-label="Adicionar Aparador Industrial Base Leque à cotação"
+                  class="btn btn-add-quote"
+                  onclick="toggleQuoteItem('aparador-base-leque', 'Aparador Industrial Base Leque')"
+                >
+                  + Adicionar à Cotação
+                </button>
+                <a
+                  href="https://wa.me/5514998278402?text=Olá!%20Tenho%20interesse%20no%20Aparador%20Industrial%20Base%20Leque%20(Metalon%2020%C3%9720%20mm%20%E2%80%94%20Chapa%2018%2C%20Esmalte%20Sint%C3%A9tico%20Suvinil%20Fosco%20Grafite%20Claro).%20Poderia%20me%20passar%20um%20or%C3%A7amento%3F"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-whatsapp btn-sm"
+                  aria-label="Orçar Aparador Industrial Base Leque via WhatsApp"
+                >
+                  Orçar
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ─── CARD 14: Estante Coluna Zigue-Zague ─── -->
+          <article
+            class="product-card"
+            data-category="estantes-aparadores"
+            data-id="estante-coluna-ziguezague"
+            data-title="Estante Coluna Zigue-Zague"
+            data-material="Metalon 20×20 mm (Chapa 18) — Tinta Esmalte Sintético Suvinil Acabamento Fosco (Cor Grafite Claro) e 6 Prateleiras"
+            data-measure="60 × 175 × 30 cm (sob medida) — Metalon 20×20 mm, chapa 18"
+            role="listitem"
+            aria-label="Estante Coluna Zigue-Zague"
+          >
+            <div class="card-image-wrap card-image-wrap--contain">
+              <img
+                src="./assets/prateleira-industrial.jpg"
+                alt="Estante Coluna Zigue-Zague com 6 prateleiras alternadas"
+                loading="lazy"
+                width="385"
+                height="737"
+              />
+              <span class="card-badge">6 Prateleiras</span>
+            </div>
+
+            <div class="card-body">
+              <div class="card-header-meta">
+                <span class="card-category">Linha Móveis · Metalon 20×20 Ch. 18</span>
+              </div>
+              <h3 class="card-title">Estante Coluna Zigue-Zague</h3>
+              <div class="card-spec-tags">
+                <span class="spec-tag spec-tag--material">Metalon 20×20 Ch. 18</span>
+                <span class="spec-tag">6 Níveis Alternados</span>
+                <span class="spec-tag">Esmalte Suvinil Grafite Claro Fosco</span>
+              </div>
+
+              <p class="card-desc">
+                Estrutura vertical escultural em metalon 20×20 mm (chapa 18) com traçado geométrico em zigue-zague,
+                6 prateleiras alternadas em madeira e acabamento em Tinta Esmalte Sintético Suvinil Fosco (Cor Grafite Claro).
+              </p>
+
+              <div class="measures-block">
+                <div class="measures-title">
+                  <span>Especificações Técnicas</span>
+                  <span>Sob Medida</span>
+                </div>
+                <table class="measures-table">
+                  <tbody>
+                    <tr>
+                      <td>Medidas de ref.</td>
+                      <td>60 × 175 × 30 cm (L × A × P)</td>
+                    </tr>
+                    <tr>
+                      <td>Perfil estrutural</td>
+                      <td>Metalon 20×20 mm — chapa 18</td>
+                    </tr>
+                    <tr>
+                      <td>Prateleiras</td>
+                      <td>6 níveis alternados em madeira</td>
+                    </tr>
+                    <tr>
+                      <td>Base</td>
+                      <td>Pés niveladores discretos</td>
+                    </tr>
+                    <tr>
+                      <td>Pintura / Acabamento</td>
+                      <td>Esmalte Sintético Suvinil Fosco — Grafite Claro</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <div class="card-actions-row">
+                <button
+                  type="button"
+                  aria-pressed="false"
+                  aria-label="Adicionar Estante Coluna Zigue-Zague à cotação"
+                  class="btn btn-add-quote"
+                  onclick="toggleQuoteItem('estante-coluna-ziguezague', 'Estante Coluna Zigue-Zague')"
+                >
+                  + Adicionar à Cotação
+                </button>
+                <a
+                  href="https://wa.me/5514998278402?text=Olá!%20Tenho%20interesse%20na%20Estante%20Coluna%20Zigue-Zague%20(Metalon%2020%C3%9720%20mm%20%E2%80%94%20Chapa%2018%2C%20Esmalte%20Sint%C3%A9tico%20Suvinil%20Fosco%20Grafite%20Claro).%20Poderia%20me%20passar%20um%20or%C3%A7amento%3F"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-whatsapp btn-sm"
+                  aria-label="Orçar Estante Coluna Zigue-Zague via WhatsApp"
+                >
+                  Orçar
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ─── CARD 15: Prateleira Suspensa Industrial Dupla com Reforço em X ─── -->
+          <article
+            class="product-card"
+            data-category="prateleiras-bancos"
+            data-id="prateleira-suspensa-dupla-x"
+            data-title="Prateleira Suspensa Industrial Dupla com Reforço em X"
+            data-material="Metalon 20×20 mm (Chapa 18) — Tinta Esmalte Sintético Suvinil Acabamento Fosco (Cor Grafite Claro) e Contraventamento em X"
+            data-measure="120 × 60 × 28 cm (sob medida) — Metalon 20×20 mm, chapa 18"
+            role="listitem"
+            aria-label="Prateleira Suspensa Industrial Dupla com Reforço em X"
+          >
+            <div class="card-image-wrap">
+              <img
+                src="./assets/prateleira-suspensa-dupla.jpg"
+                alt="Prateleira Suspensa Industrial Dupla com suportes em X em metalon 20x20"
+                loading="lazy"
+                width="720"
+                height="720"
+              />
+              <span class="card-badge">Sob Medida</span>
+            </div>
+
+            <div class="card-body">
+              <div class="card-header-meta">
+                <span class="card-category">Linha Móveis · Metalon 20×20 Ch. 18</span>
+              </div>
+              <h3 class="card-title">Prateleira Suspensa Industrial Dupla com Reforço em X</h3>
+              <div class="card-spec-tags">
+                <span class="spec-tag spec-tag--material">Metalon 20×20 Ch. 18</span>
+                <span class="spec-tag">Contraventamento em X</span>
+                <span class="spec-tag">2 Níveis Madeira</span>
+                <span class="spec-tag">Esmalte Suvinil Grafite Claro Fosco</span>
+              </div>
+
+              <p class="card-desc">
+                Suportes de parede em metalon 20×20 mm (chapa 18) com contraventamento lateral em "X", dois níveis
+                de prateleira em madeira amadeirada e pintura em Tinta Esmalte Sintético Suvinil Fosco (Cor Grafite Claro).
+              </p>
+
+              <div class="measures-block">
+                <div class="measures-title">
+                  <span>Especificações Técnicas</span>
+                  <span>Sob Medida</span>
+                </div>
+                <table class="measures-table">
+                  <tbody>
+                    <tr>
+                      <td>Medidas de ref.</td>
+                      <td>120 × 60 × 28 cm (L × A × P)</td>
+                    </tr>
+                    <tr>
+                      <td>Perfil estrutural</td>
+                      <td>Metalon 20×20 mm — chapa 18</td>
+                    </tr>
+                    <tr>
+                      <td>Suportes</td>
+                      <td>Estrutura metálica com reforço em X</td>
+                    </tr>
+                    <tr>
+                      <td>Prateleiras</td>
+                      <td>2 níveis em madeira / MDF amadeirado</td>
+                    </tr>
+                    <tr>
+                      <td>Pintura / Acabamento</td>
+                      <td>Esmalte Sintético Suvinil Fosco — Grafite Claro</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <div class="card-actions-row">
+                <button
+                  type="button"
+                  aria-pressed="false"
+                  aria-label="Adicionar Prateleira Suspensa Industrial Dupla com Reforço em X à cotação"
+                  class="btn btn-add-quote"
+                  onclick="toggleQuoteItem('prateleira-suspensa-dupla-x', 'Prateleira Suspensa Industrial Dupla com Reforço em X')"
+                >
+                  + Adicionar à Cotação
+                </button>
+                <a
+                  href="https://wa.me/5514998278402?text=Olá!%20Tenho%20interesse%20na%20Prateleira%20Suspensa%20Industrial%20Dupla%20com%20Refor%C3%A7o%20em%20X%20(Metalon%2020%C3%9720%20mm%20%E2%80%94%20Chapa%2018%2C%20Esmalte%20Sint%C3%A9tico%20Suvinil%20Fosco%20Grafite%20Claro).%20Poderia%20me%20passar%20um%20or%C3%A7amento%3F"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-whatsapp btn-sm"
+                  aria-label="Orçar Prateleira Suspensa Industrial Dupla via WhatsApp"
+                >
+                  Orçar
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <div class="catalog-empty-state" id="catalog-empty-state" role="status">
+            <h3>Nenhuma peça encontrada para esse filtro</h3>
+            <p>Tente outro termo (ex: metalon, cantoneira, rack, estante) ou clique em "Todos".</p>
+          </div>
 
         </div>
 
@@ -1191,8 +1942,7 @@
             </div>
             <h3 class="step-title">Confira as Opções</h3>
             <p class="step-desc">
-              Revise as medidas do vão, perfil do tubo, espessura da chapa e tipo de pintura
-              (primer anticorrosivo ou esmalte sintético).
+              Revise as medidas do vão, perfil do tubo, espessura da chapa e acabamento em Tinta Esmalte Sintético Suvinil Fosco (Cor Grafite Claro).
             </p>
           </div>
 
@@ -1251,8 +2001,8 @@
             <div class="dif-icon">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
             </div>
-            <h3>Tratamento Anticorrosivo</h3>
-            <p>Aplicação de primers inibidores de ferrugem ou Esmalte Sintético para garantir longevidade de décadas em ambientes externos.</p>
+            <h3>Pintura &amp; Acabamento Padrão</h3>
+            <p>Todas as peças recebem acabamento em Tinta Esmalte Sintético Suvinil Fosco (Cor Grafite Claro), garantindo proteção anticorrosiva e visual industrial uniforme.</p>
           </div>
 
           <div class="dif-card">
@@ -1499,10 +2249,10 @@
         <div class="footer-col">
           <h4>Linhas de Aço</h4>
           <ul>
-            <li><a href="#catalogo" onclick="filterCatalog('moveis')">Mesas Industriais</a></li>
-            <li><a href="#catalogo" onclick="filterCatalog('suportes')">Prateleiras &amp; Estantes</a></li>
-            <li><a href="#catalogo" onclick="filterCatalog('portoes')">Grades &amp; Portões</a></li>
-            <li><a href="#catalogo" onclick="filterCatalog('estruturas')">Escadas &amp; Mezaninos</a></li>
+            <li><a href="#catalogo" onclick="filterCatalog('racks-mesas')">Racks &amp; Mesas</a></li>
+            <li><a href="#catalogo" onclick="filterCatalog('estantes-aparadores')">Estantes &amp; Aparadores</a></li>
+            <li><a href="#catalogo" onclick="filterCatalog('prateleiras-bancos')">Prateleiras &amp; Bancos</a></li>
+            <li><a href="#catalogo" onclick="filterCatalog('seguranca-grades')">Segurança &amp; Grades</a></li>
             <li><a href="./politica-de-uso.html">Política de Uso</a></li>
           </ul>
         </div>
@@ -1599,6 +2349,7 @@
         {
           id: card.dataset.id,
           title: card.dataset.title,
+          material: card.dataset.material || '',
           measure: card.dataset.measure,
           specifications: Array.from(card.querySelectorAll('.spec-tag'))
             .map(tag => tag.textContent.trim())
@@ -1709,11 +2460,19 @@
         itemInfo.className = 'drawer-item-info';
         const title = document.createElement('h4');
         title.textContent = `${index + 1}. ${item.title}`;
+        const material = document.createElement('p');
+        if (item.material) {
+          material.textContent = `Material: ${item.material}`;
+        }
         const specifications = document.createElement('p');
         specifications.textContent = `Especificações: ${item.specifications}`;
         const measure = document.createElement('p');
         measure.textContent = `Medidas de referência: ${item.measure}`;
-        itemInfo.append(title, specifications, measure);
+        if (item.material) {
+          itemInfo.append(title, material, specifications, measure);
+        } else {
+          itemInfo.append(title, specifications, measure);
+        }
 
         const controls = document.createElement('div');
         controls.className = 'drawer-item-controls';
@@ -1828,6 +2587,9 @@
       msg += '*ITENS DE INTERESSE:*\n';
       quoteItems.forEach((item, index) => {
         msg += `${index + 1}. *${item.title}* — Quantidade: ${item.quantity}\n`;
+        if (item.material) {
+          msg += `   Material e acabamento: ${item.material}\n`;
+        }
         msg += `   Medidas de referência: ${item.measure}\n`;
         msg += `   Especificações: ${item.specifications}\n`;
       });
@@ -1844,24 +2606,61 @@
     const products = document.querySelectorAll('.product-card');
     const searchCatalogInput = document.getElementById('catalog-search-input');
     const heroSearchField = document.getElementById('hero-search-field');
+    const catalogEmptyState = document.getElementById('catalog-empty-state');
+
+    function updateCategoryCounts() {
+      const counts = {
+        todos: products.length,
+        'racks-mesas': 0,
+        'estantes-aparadores': 0,
+        'prateleiras-bancos': 0,
+        'seguranca-grades': 0
+      };
+      products.forEach(card => {
+        const cat = card.getAttribute('data-category');
+        if (Object.prototype.hasOwnProperty.call(counts, cat)) {
+          counts[cat] += 1;
+        }
+      });
+      Object.entries(counts).forEach(([key, value]) => {
+        const el = document.getElementById(`count-${key}`);
+        if (el) el.textContent = String(value);
+      });
+    }
 
     function applyCatalogFilters() {
       const query = (searchCatalogInput.value || heroSearchField.value || '').toLowerCase().trim();
+      let visibleCount = 0;
 
       products.forEach(card => {
         const category = card.getAttribute('data-category');
         const title = (card.getAttribute('data-title') || '').toLowerCase();
+        const material = (card.getAttribute('data-material') || '').toLowerCase();
+        const measure = (card.getAttribute('data-measure') || '').toLowerCase();
+        const specs = Array.from(card.querySelectorAll('.spec-tag'))
+          .map(tag => tag.textContent.toLowerCase())
+          .join(' ');
         const desc = card.querySelector('.card-desc').textContent.toLowerCase();
 
         const matchCategory = (activeFilter === 'todos') || (category === activeFilter);
-        const matchSearch = !query || title.includes(query) || desc.includes(query);
+        const matchSearch = !query
+          || title.includes(query)
+          || material.includes(query)
+          || measure.includes(query)
+          || specs.includes(query)
+          || desc.includes(query);
 
         if (matchCategory && matchSearch) {
           card.style.display = 'flex';
+          visibleCount += 1;
         } else {
           card.style.display = 'none';
         }
       });
+
+      if (catalogEmptyState) {
+        catalogEmptyState.style.display = visibleCount === 0 ? 'block' : 'none';
+      }
     }
 
     function filterCatalog(category) {
@@ -1882,13 +2681,25 @@
       }
     }
 
-    searchCatalogInput.addEventListener('input', applyCatalogFilters);
+    searchCatalogInput.addEventListener('input', () => {
+      heroSearchField.value = searchCatalogInput.value;
+      applyCatalogFilters();
+    });
     heroSearchField.addEventListener('input', () => {
       searchCatalogInput.value = heroSearchField.value;
       applyCatalogFilters();
       if (heroSearchField.value.trim().length > 0) {
         document.getElementById('catalogo').scrollIntoView({ behavior: 'smooth' });
       }
+    });
+
+    document.querySelectorAll('.app-card[role="button"]').forEach(card => {
+      card.addEventListener('keydown', event => {
+        if (event.key === 'Enter' || event.key === ' ') {
+          event.preventDefault();
+          card.click();
+        }
+      });
     });
 
     // ── Observer para links ativos na navegação ──
@@ -1911,14 +2722,16 @@
 
     sections.forEach(s => navObserver.observe(s));
 
-    // ── Alternador de imagem da lixeira retrátil (aberta / fechada) ──
-    function switchLixeiraImg(src, btn) {
-      const img = document.getElementById('img-lixeira');
+    // ── Alternador de imagem dos cards (Grade / Lixeira) ──
+    function switchCardImg(imgId, src, btn) {
+      const img = document.getElementById(imgId);
       if (img) {
         img.src = src;
-        img.alt = btn.dataset.imageAlt;
+        if (btn && btn.dataset.imageAlt) {
+          img.alt = btn.dataset.imageAlt;
+        }
       }
-      const parent = btn.parentElement;
+      const parent = btn ? btn.parentElement : null;
       if (parent) {
         parent.querySelectorAll('.thumb-btn').forEach(button => {
           const isActive = button === btn;
@@ -1928,7 +2741,12 @@
       }
     }
 
-    // Inicializa interface da cotação e garante reprodução do vídeo hero
+    function switchLixeiraImg(src, btn) {
+      switchCardImg('img-lixeira', src, btn);
+    }
+
+    // Inicializa contadores, interface da cotação e garante reprodução do vídeo hero
+    updateCategoryCounts();
     updateQuoteUI();
     const heroVideo = document.getElementById('hero-video');
     if (heroVideo) {
