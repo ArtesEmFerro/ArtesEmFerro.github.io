@@ -1071,8 +1071,37 @@ img {
   object-fit: cover;
   object-position: 48% center;
 }
+.card-image-wrap--contain {
+  background: linear-gradient(180deg, #f8fafc 0%, #eef2f6 100%);
+  padding: var(--space-2);
+}
+.card-image-wrap--contain img {
+  object-fit: contain;
+  object-position: center;
+  border-radius: var(--radius-xs);
+}
+.card-image-wrap--bottom img {
+  object-fit: cover;
+  object-position: center 72%;
+}
 .product-card:hover .card-image-wrap img {
   transform: scale(1.03);
+}
+
+.catalog-empty-state {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: var(--space-12) var(--space-6);
+  background: var(--color-surface-card);
+  border: 1px dashed var(--color-border-strong);
+  border-radius: var(--radius-lg);
+  color: var(--color-text-muted);
+  display: none;
+}
+.catalog-empty-state h3 {
+  color: var(--color-text-primary);
+  font-size: var(--text-lg);
+  margin-bottom: var(--space-2);
 }
 
 .card-image-placeholder {
@@ -1193,6 +1222,12 @@ img {
   font-weight: 600;
   padding: 3px 8px;
   border-radius: var(--radius-xs);
+}
+.spec-tag--material {
+  background: rgba(180, 83, 9, 0.08);
+  border-color: rgba(180, 83, 9, 0.25);
+  color: var(--color-amber-700);
+  font-weight: 700;
 }
 
 .card-desc {
